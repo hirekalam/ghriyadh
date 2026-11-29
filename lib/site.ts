@@ -26,7 +26,7 @@ export const site = {
 export const navLinks = [
   { href: "/", label: "الرئيسية" },
   { href: "/services", label: "الخدمات" },
-  { href: "/gallery", label: "أعمالنا" },
+  { href: "/gallery", label: "معرض التصاميم" },
   { href: "/about", label: "من نحن" },
   { href: "/why-us", label: "لماذا البيت الأخضر" },
   { href: "/process", label: "آلية العمل" },

@@ -22,6 +22,7 @@ export default function ContactPage() {
       value: site.phoneDisplay,
       href: `tel:${site.phoneTel}`,
       label: "اضغط للاتصال",
+      ltr: true,
     },
     {
       icon: MessageCircle,
@@ -30,6 +31,7 @@ export default function ContactPage() {
       href: whatsappLink(defaultWhatsappMsg),
       label: "راسلنا الآن",
       external: true,
+      ltr: true,
     },
     {
       icon: Mail,
@@ -37,14 +39,16 @@ export default function ContactPage() {
       value: site.email,
       href: `mailto:${site.email}`,
       label: "أرسل لنا بريداً",
+      ltr: true,
     },
     {
       icon: MapPin,
       title: "الموقع",
-      value: site.addressShort,
+      value: site.address,
       href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`,
       label: "عرض على الخريطة",
       external: true,
+      ltr: false,
     },
   ];
 
@@ -82,7 +86,10 @@ export default function ContactPage() {
                         <span className="block text-sm font-semibold text-muted">
                           {card.title}
                         </span>
-                        <span className="mt-0.5 block font-bold text-ink" dir="ltr">
+                        <span
+                          className="mt-0.5 block font-bold text-ink"
+                          dir={card.ltr ? "ltr" : "rtl"}
+                        >
                           {card.value}
                         </span>
                         <span className="mt-0.5 block text-sm font-semibold text-brand">

@@ -166,7 +166,7 @@ export default function HomePage() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               {[
-                { t: "حدائق فلل", href: "/services/garden-landscaping-riyadh" },
+                { t: "مصممو تنسيق حدائق", href: "/services/garden-landscaping-riyadh" },
                 { t: "ثيل صناعي", href: "/services/artificial-grass" },
                 { t: "شبكات ري", href: "/services/automatic-irrigation" },
                 { t: "جلسات خارجية", href: "/services/outdoor-seating" },
@@ -374,9 +374,9 @@ export default function HomePage() {
         <div className="container-site">
           <Reveal>
             <SectionHeading
-              eyebrow="أعمالنا"
-              title="معرض المساحات الخارجية"
-              description="نظرة على اتجاهات التصميم التي نعمل بها. لمعرفة تفاصيل مشاريع محددة، تحدث معنا مباشرة."
+              eyebrow="نماذج ملهمة"
+              title="ننفّذ مشاريع مماثلة لهذه التصاميم"
+              description="نماذج وتصورات لأفكار تنسيق الحدائق التي ننفّذ مثلها وأكثر في الرياض. تواصل معنا لمشاهدة مشاريعنا المنفذة على أرض الواقع."
             />
           </Reveal>
           <div className="mt-12">
@@ -384,7 +384,7 @@ export default function HomePage() {
           </div>
           <div className="mt-10 text-center">
             <Link href="/gallery" className="btn-secondary">
-              شاهد المزيد من الأعمال
+              استكشف نماذج التصاميم
               <ArrowLeft className="h-5 w-5" />
             </Link>
           </div>

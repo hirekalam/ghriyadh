@@ -7,9 +7,9 @@ import { breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "أعمال تنسيق حدائق بالرياض | معرض البيت الأخضر",
+  title: "نماذج تصاميم حدائق بالرياض | ننفّذ مشاريع مماثلة - البيت الأخضر",
   description:
-    "معرض أعمال وأفكار تنسيق الحدائق في الرياض: تصاميم لحدائق الفلل، الجلسات الخارجية، الشلالات والنوافير، الثيل الطبيعي والصناعي، والبرجولات. شاهد أعمالنا الآن.",
+    "نماذج وأفكار تنسيق الحدائق في الرياض التي ننفّذ مشاريع مماثلة لها: حدائق الفلل، الجلسات الخارجية، الشلالات والنوافير، الثيل الطبيعي والصناعي، والبرجولات.",
   path: "/gallery",
 });
 
@@ -17,14 +17,14 @@ export default function GalleryPage() {
   return (
     <>
       <JsonLd data={localBusinessJsonLd()} />
-      <JsonLd data={breadcrumbJsonLd([{ name: "أعمالنا", url: "/gallery" }])} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "معرض التصاميم", url: "/gallery" }])} />
 
       <PageHero
-        eyebrow="أعمالنا"
-        title="معرض المساحات الخارجية"
-        titleEn="Our Work"
-        description="اتجاهات تصميم نعمل بها لتنسيق المساحات الخارجية في الرياض. للتفاصيل والدروس المستفادة من مشاريع محددة، تواصل معنا مباشرة."
-        crumbs={[{ label: "أعمالنا" }]}
+        eyebrow="ننفّذ مشاريع مماثلة"
+        title="ننفّذ مشاريع مماثلة لهذه التصاميم"
+        titleEn="Projects We Deliver"
+        description="نستعرض هنا نماذج واتجاهات تصميم ننفّذ مشاريع مماثلة لها في الرياض. لمشاهدة أمثلة من تنفيذنا الفعلي، تواصل معنا مباشرة."
+        crumbs={[{ label: "معرض التصاميم" }]}
       />
 
       <section className="section-pad">

@@ -32,12 +32,12 @@ export type Service = {
 export const services: Service[] = [
   {
     slug: "garden-landscaping-riyadh",
-    title: "تنسيق حدائق بالرياض",
-    titleEn: "Garden Landscaping",
-    short: "تصميم وتنسيق حدائق منزلية وفلل بتخطيط متكامل يبدأ بدراسة الشمس والتربة وينتهي بمساحة متوازنة بين الخضرة والجلسات بلمسة معاصرة.",
-    seoTitle: "تنسيق حدائق بالرياض | شركة البيت الأخضر",
+    title: "مصممو تنسيق حدائق بالرياض",
+    titleEn: "Landscaping Designers in Riyadh",
+    short: "فريق مصممي تنسيق حدائق بالرياض يقدم تخطيطاً هندسياً وتصميماً مخصصاً لحدائق الفلل والمنازل يوازن بين الجمال والوظيفة ومناخ الرياض.",
+    seoTitle: "مصممو تنسيق حدائق بالرياض | تصميم حدائق فلل ومنازل - البيت الأخضر",
     metaDescription:
-      "تصميم وتنسيق حدائق منزلية وفلل في الرياض بجودة عالية ومراعاة المناخ. اطلب استشارتك المجانية الآن واستفد من حلول ري فعّالة ونباتات محلية.",
+      "فريق مصممي تنسيق حدائق بالرياض من البيت الأخضر: تخطيط معماري وتصميم حدائق الفلل والمنازل مع دراسة الشمس والتربة والري. اطلب استشارة مصمم حدائق الآن.",
     intro:
       "نقدّم خدمة متكاملة لتنسيق الحدائق المنزلية وحدائق الفلل في الرياض، تبدأ بفهم طبيعة المساحة واحتياجك اليومي، وتنتهي بمساحة خضراء متكاملة تتناغم مع تصميم منزلك. نراعي في كل مرحلة مناخ الرياض واتجاهات الشمس وترشيد استهلاك المياه، لنمنحك حديقة جميلة تبقى كذلك طوال العام.",
     definition:
@@ -155,11 +155,11 @@ export const services: Service[] = [
       "/images/services/service-villa-landscaipng-riyadh.webp",
     ],
     keywords: [
-      "تنسيق حدائق بالرياض",
-      "تصميم حدائق بالرياض",
-      "تنسيق حدائق فلل بالرياض",
-      "شركة تنسيق حدائق بالرياض",
-      "تنسيق حدائق منزلية بالرياض",
+      "مصممو تنسيق حدائق بالرياض",
+      "مصمم حدائق بالرياض",
+      "مهندس تنسيق حدائق بالرياض",
+      "تصميم حدائق فلل بالرياض",
+      "تخطيط مساحات خارجية بالرياض",
     ],
   },
   {
@@ -259,12 +259,12 @@ export const services: Service[] = [
         a: "المعاينة الميدانية تجيب على ذلك: نفحص البنية والعزل والتصريف ونقرر معاً الجاهزية وخطة العمل.",
       },
     ],
-    image: "/images/services/service-outdoor-seating.webp",
+    image: "/images/services/service-rooftop-spaces.webp",
     imageAlt: "تنسيق سطح فيلا في الرياض بجلسة عصرية ونباتات متحملة للحرارة",
     gallery: [
       "/images/services/service-pergolas-shades.webp",
       "/images/services/service-villa-landscaipng-riyadh.webp",
-      "/images/services/service-rooftop-spaces.webp",
+      "/images/services/service-outdoor-seating.webp",
     ],
     keywords: [
       "تنسيق أسطح بالرياض",
@@ -1305,7 +1305,7 @@ export const services: Service[] = [
         a: "تواصل معنا وأرسل صور المساحة أو حدد موعد معاينة، وسنقترح عليك التصميم المناسب والخيارات المتاحة.",
       },
     ],
-    image: "/images/services/service-pergolas-shades.webp",
+    image: "/images/services/service-under-stair-landscaping-riyadh.webp",
     imageAlt: "تنسيق المساحة تحت الدرج بنباتات ظليلة وأحواض أنيقة في الرياض",
     gallery: [
       "/images/services/service-villa-landscaipng-riyadh.webp",

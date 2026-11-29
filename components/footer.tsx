@@ -93,7 +93,7 @@ export default function Footer() {
             روابط مهمة
           </h3>
           <ul className="space-y-3 text-sm">
-            <li><Link href="/gallery" className="text-white/70 hover:text-lime-leaf">أعمالنا</Link></li>
+            <li><Link href="/gallery" className="text-white/70 hover:text-lime-leaf">معرض التصاميم</Link></li>
             <li><Link href="/about" className="text-white/70 hover:text-lime-leaf">من نحن</Link></li>
             <li><Link href="/why-us" className="text-white/70 hover:text-lime-leaf">لماذا البيت الأخضر</Link></li>
             <li><Link href="/process" className="text-white/70 hover:text-lime-leaf">آلية العمل</Link></li>
