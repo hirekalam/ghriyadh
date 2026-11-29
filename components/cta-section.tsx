@@ -38,20 +38,24 @@ export default function CtaSection({
               <a
                 href={`tel:${site.phoneTel}`}
                 onClick={() => trackEvent("phone_click", { label: "cta-section" })}
-                className="btn-light w-full sm:w-auto"
+                className="group btn-light w-full sm:w-auto"
               >
-                <Phone className="h-5 w-5" />
-                اتصال
+                <Phone className="h-5 w-5 transition-transform duration-300 group-hover:rotate-12" />
+                اتصال مباشر
               </a>
               <a
                 href={whatsappLink(defaultWhatsappMsg)}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent("whatsapp_click", { label: "cta-section" })}
-                className="btn-whatsapp w-full sm:w-auto"
+                className="group btn-whatsapp w-full sm:w-auto"
               >
+                <span className="relative flex h-2.5 w-2.5">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-75" />
+                  <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-white" />
+                </span>
                 تواصل عبر واتساب
-                <ArrowLeft className="h-5 w-5" />
+                <ArrowLeft className="h-5 w-5 transition-transform duration-300 group-hover:-translate-x-1" />
               </a>
             </div>
             <p className="mt-6 text-sm text-white/60">

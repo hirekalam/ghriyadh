@@ -110,7 +110,7 @@ export default function HeroSlider() {
       {slides.map((s, i) => (
         <div
           key={s.image}
-          className={`absolute inset-0 transition-opacity duration-[1200ms] ease-out ${i === index ? "opacity-100" : "opacity-0"
+          className={`absolute inset-0 transition-opacity duration-[1500ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${i === index ? "opacity-100" : "opacity-0"
             }`}
           aria-hidden={i !== index}
         >
@@ -155,17 +155,21 @@ export default function HeroSlider() {
             className="animate-fade-up mt-9 flex flex-col gap-4 sm:flex-row"
             style={{ animationDelay: "300ms" }}
           >
-            <Link href="/contact" className="btn-primary text-lg">
+            <Link href="/contact" className="group btn-primary text-lg">
               اطلب تصميمك الآن
-              <ArrowLeft className="h-5 w-5" />
+              <ArrowLeft className="h-5 w-5 transition-transform duration-300 group-hover:-translate-x-1" />
             </Link>
             <a
               href={whatsappLink(defaultWhatsappMsg)}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-whatsapp text-lg"
+              className="group btn-whatsapp text-lg"
             >
-              تواصل معنا عبر واتساب
+              <span className="relative flex h-2.5 w-2.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-75" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-white" />
+              </span>
+              تواصل عبر واتساب
             </a>
           </div>
           <div

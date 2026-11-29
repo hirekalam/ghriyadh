@@ -141,6 +141,9 @@ export default function Header() {
   }, [pathname]);
 
   const solid = scrolled || !transparent;
+  const headerLinks = navLinks.filter(
+    (link) => link.href !== "/faq" && link.href !== "/blog" && link.href !== "/contact"
+  );
 
   return (
     <>
@@ -160,7 +163,7 @@ export default function Header() {
             <Logo onDark={!solid} />
 
             <nav className="hidden items-center gap-1 xl:flex" aria-label="القائمة الرئيسية">
-              {navLinks.slice(0, 8).map((link) => {
+              {headerLinks.map((link) => {
                 const active = pathname === link.href;
                 return (
                   <Link
@@ -257,7 +260,7 @@ export default function Header() {
 
           <nav className="flex-1 overflow-y-auto px-4 py-6" aria-label="قائمة الجوال">
             <ul className="space-y-1">
-              {navLinks.map((link) => {
+              {[...headerLinks, { href: "/contact", label: "تواصل معنا" }].map((link) => {
                 const active = pathname === link.href;
                 return (
                   <li key={link.href}>

@@ -44,6 +44,20 @@ export default function ContactForm() {
     return next;
   }
 
+  function buildWhatsappMessage() {
+    const lines = [
+      "السلام عليكم، أرغب في طلب استشارة من شركة بيت الأخضر:",
+      `• الاسم: ${formData.name}`,
+      `• الجوال: ${formData.phone}`,
+      `• الخدمة المطلوبة: ${formData.service}`,
+    ];
+    if (formData.neighborhood) lines.push(`• الحي: ${formData.neighborhood}`);
+    if (formData.contactTime) lines.push(`• الوقت المفضل للتواصل: ${formData.contactTime}`);
+    if (formData.message.trim()) lines.push(`• تفاصيل المشروع: ${formData.message.trim()}`);
+    if (formData.images.trim()) lines.push(`• ملاحظة الصور: ${formData.images.trim()}`);
+    return lines.join("\n");
+  }
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     const next = validate();
@@ -52,25 +66,29 @@ export default function ContactForm() {
 
     setState("loading");
     trackEvent("contact_form_submit", { service: formData.service });
+    trackEvent("whatsapp_click", { label: "contact-form-direct" });
+
+    const waUrl = whatsappLink(buildWhatsappMessage());
+    window.open(waUrl, "_blank", "noopener,noreferrer");
 
     try {
-      const payload = {
-        name: formData.name,
-        phone: formData.phone,
-        service: formData.service,
-        neighborhood: formData.neighborhood,
-        message: formData.message,
-        contactTime: formData.contactTime,
-      };
       await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        body: JSON.stringify({
+          name: formData.name,
+          phone: formData.phone,
+          service: formData.service,
+          neighborhood: formData.neighborhood,
+          message: formData.message,
+          contactTime: formData.contactTime,
+        }),
       });
-      setState("success");
     } catch {
-      setState("error");
+      // Non-blocking fallback: WhatsApp already opened directly
     }
+
+    setState("success");
   }
 
   const inputClass = (hasError?: string) =>
@@ -90,15 +108,13 @@ export default function ContactForm() {
           أيضاً مراسلتنا مباشرة عبر واتساب لتسريع الرد.
         </p>
         <a
-          href={whatsappLink(
-            `السلام عليكم، أنا ${formData.name || "عميل البيت الأخضر"}، أرسلت طلب استشارة بخصوص خدمة ${formData.service || "تنسيق الحدائق"}.`
-          )}
+          href={whatsappLink(buildWhatsappMessage())}
           target="_blank"
           rel="noopener noreferrer"
           className="btn-whatsapp mt-6"
           onClick={() => trackEvent("whatsapp_click", { label: "form-success" })}
         >
-          مراسلتنا عبر واتساب
+          فتح المحادثة في واتساب
         </a>
       </div>
     );
@@ -252,16 +268,16 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={state === "loading"}
-        className="btn-primary mt-7 w-full disabled:cursor-not-allowed disabled:opacity-70"
+        className="btn-whatsapp mt-7 w-full disabled:cursor-not-allowed disabled:opacity-70"
       >
         {state === "loading" ? (
           <>
             <Loader2 className="h-5 w-5 animate-spin" />
-            جارٍ الإرسال...
+            جارٍ التحويل إلى واتساب...
           </>
         ) : (
           <>
-            اطلب استشارتك
+            إرسال الطلب مباشرة عبر واتساب
             <Send className="h-5 w-5" />
           </>
         )}

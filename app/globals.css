@@ -123,19 +123,37 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-gold/30 bg-brand-gradient px-6 py-3.5 text-base font-semibold text-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-light/60 hover:shadow-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
+    @apply relative overflow-hidden inline-flex items-center justify-center gap-2 rounded-2xl border border-gold/30 bg-brand-gradient px-6 py-3.5 text-base font-semibold text-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-gold-light/60 hover:shadow-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 active:translate-y-0;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-gold/30 bg-white/95 px-6 py-3.5 text-base font-semibold text-forest shadow-subtle transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold-soft/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
+    @apply relative overflow-hidden inline-flex items-center justify-center gap-2 rounded-2xl border border-gold/30 bg-white/95 px-6 py-3.5 text-base font-semibold text-forest shadow-subtle transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:bg-gold-soft/20 hover:shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 active:translate-y-0;
   }
 
   .btn-whatsapp {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-6 py-3.5 text-base font-semibold text-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:brightness-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2;
+    @apply relative overflow-hidden inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-6 py-3.5 text-base font-semibold text-white shadow-[0_10px_25px_-8px_rgba(37,211,102,0.5)] transition-all duration-300 hover:-translate-y-1 hover:brightness-105 hover:shadow-[0_16px_32px_-8px_rgba(37,211,102,0.65)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 active:translate-y-0;
   }
 
   .btn-light {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-gold-light/40 bg-white px-6 py-3.5 text-base font-semibold text-forest shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-soft/30 hover:shadow-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-forest;
+    @apply relative overflow-hidden inline-flex items-center justify-center gap-2 rounded-2xl border border-gold-light/40 bg-white px-6 py-3.5 text-base font-semibold text-forest shadow-card transition-all duration-300 hover:-translate-y-1 hover:bg-gold-soft/30 hover:shadow-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-forest active:translate-y-0;
+  }
+
+  .btn-primary::after,
+  .btn-whatsapp::after,
+  .btn-light::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(120%) skewX(-20deg);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+    transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+  }
+
+  .btn-primary:hover::after,
+  .btn-whatsapp:hover::after,
+  .btn-light:hover::after {
+    transform: translateX(-120%) skewX(-20deg);
   }
 
   .card-surface {

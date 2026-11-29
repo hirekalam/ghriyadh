@@ -78,8 +78,8 @@ const config: Config = {
       },
       keyframes: {
         fadeUp: {
-          "0%": { opacity: "0", transform: "translateY(24px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
+          "0%": { opacity: "0", transform: "translateY(28px)", filter: "blur(6px)" },
+          "100%": { opacity: "1", transform: "translateY(0)", filter: "blur(0px)" },
         },
         fadeIn: {
           "0%": { opacity: "0" },
@@ -102,8 +102,8 @@ const config: Config = {
           "100%": { transform: "translateX(-100%)" },
         },
         heroZoom: {
-          "0%": { transform: "scale(1.04)" },
-          "100%": { transform: "scale(1.16)" },
+          "0%": { transform: "scale(1.01)" },
+          "100%": { transform: "scale(1.1)" },
         },
         heroProgress: {
           "0%": { transform: "scaleX(0)" },
