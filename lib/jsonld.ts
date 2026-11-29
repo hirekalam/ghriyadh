@@ -3,9 +3,10 @@ import { site } from "./site";
 export function localBusinessJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "ProfessionalService"],
+    "@type": ["LocalBusiness", "HomeAndConstructionBusiness", "ProfessionalService"],
     "@id": `${site.url}/#localbusiness`,
-    name: `${site.name} - ${site.nameAr}`,
+    name: `${site.nameFullAr} — ${site.name}`,
+    alternateName: `${site.name} - ${site.nameAr}`,
     description:
       "تصميم وتنسيق الحدائق والمساحات الخارجية في الرياض، المملكة العربية السعودية. خدمات متكاملة من التصميم إلى التنفيذ مع مراعاة المناخ المحلي.",
     url: site.url,
@@ -14,15 +15,18 @@ export function localBusinessJsonLd() {
     logo: `${site.url}/green-house-riyadh-logo.webp`,
     priceRange: "$$",
     image: [
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+      `${site.url}/images/slider-images/service-landscaping-riyadh.webp`,
+      `${site.url}/images/slider-images/service-pergolas-shades.webp`,
     ],
     address: {
       "@type": "PostalAddress",
+      streetAddress: site.streetAddress,
       addressLocality: "الرياض",
       addressRegion: "الرياض",
+      postalCode: site.postalCode,
       addressCountry: "SA",
     },
+    hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`,
     areaServed: {
       "@type": "City",
       name: "الرياض",
@@ -47,7 +51,7 @@ export function localBusinessJsonLd() {
 }
 
 export function websiteJsonLd() {
-  const brandName = `${site.name} - ${site.nameAr}`;
+  const brandName = `${site.nameFullAr} — ${site.name}`;
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -76,8 +80,10 @@ export function websiteJsonLd() {
         },
         address: {
           "@type": "PostalAddress",
+          streetAddress: site.streetAddress,
           addressLocality: "الرياض",
           addressRegion: "الرياض",
+          postalCode: site.postalCode,
           addressCountry: "SA",
         },
         sameAs: [],

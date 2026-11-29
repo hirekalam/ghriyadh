@@ -134,11 +134,11 @@ export default function ProcessPage() {
                     className={`overflow-hidden shape-media ${reversed ? "lg:order-1" : ""}`}
                   >
                     <Image
-                      src={`https://images.unsplash.com/photo-${
+                      src={
                         i % 2 === 0
-                          ? "1600585154340-be6161a56a0c"
-                          : "1620121692029-d088224ddc74"
-                      }?auto=format&fit=crop&w=1200&q=80`}
+                          ? "/images/misc/garden-landscaping.webp"
+                          : "/images/misc/green-plants.webp"
+                      }
                       alt={`خطوة ${step.title} في عملية تنسيق الحدائق`}
                       width={1200}
                       height={900}
@@ -204,7 +204,7 @@ export default function ProcessPage() {
           </div>
           <div className="overflow-hidden shape-media">
             <Image
-              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+              src="/images/misc/about.webp"
               alt="مراحل تنفيذ تنسيق حديقة في الرياض من التجهيز إلى الزراعة"
               width={1200}
               height={900}

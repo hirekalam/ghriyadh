@@ -83,7 +83,7 @@ export default function AboutPage() {
           <div className="relative">
             <div className="overflow-hidden shape-media">
               <Image
-                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
+                src="/images/misc/about.webp"
                 alt="مساحة خارجية منسقة بعناية في فيلا حديثة"
                 width={1400}
                 height={1000}
@@ -133,7 +133,7 @@ export default function AboutPage() {
           <div className="relative order-2 lg:order-1">
             <div className="overflow-hidden shape-media">
               <Image
-                src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1400&q=80"
+                src="/images/misc/vision.webp"
                 alt="جلسة خارجية عصرية بمساحة خضراء"
                 width={1400}
                 height={1000}
@@ -224,7 +224,7 @@ export default function AboutPage() {
           <div className="relative order-2 lg:order-1">
             <div className="overflow-hidden shape-media">
               <Image
-                src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1400&q=80"
+                src="/images/misc/vision.webp"
                 alt="جلسة خارجية عصرية بمساحة خضراء"
                 width={1400}
                 height={1000}

@@ -4,6 +4,7 @@ export type GalleryItem = {
   category: string;
   label: string;
   tall?: boolean;
+  isInspiration?: boolean;
 };
 
 export const galleryCategories = [
@@ -20,82 +21,84 @@ export const galleryCategories = [
   "مساحات أسطح",
 ];
 
+// ملاحظة: هذه الصور تعرض اتجاهات التصميم ومشاريع مماثلة ننفذها.
+// لرؤية أعمالنا الفعلية تواصل معنا مباشرة.
 export const galleryItems: GalleryItem[] = [
   {
-    src: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=80",
-    alt: "تصميم حديقة سكنية خضراء بمسطح عشبي",
+    src: "/images/services/service-landscaping-riyadh.webp",
+    alt: "تنسيق حديقة سكنية خضراء بمسطح عشبي — مشروع مماثل ننفذه في الرياض",
     category: "حدائق",
-    label: "تصميم حديقة سكنية",
+    label: "تنسيق حديقة سكنية",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80",
-    alt: "واجهة فيلا حديثة بمساحة خارجية منسقة",
+    src: "/images/services/service-villa-landscaipng-riyadh.webp",
+    alt: "تنسيق حديقة فيلا حديثة بمساحة خارجية منسقة — مشروع مماثل بالرياض",
     category: "فلل",
     label: "مساحة خارجية لفيلا",
   },
   {
-    src: "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1200&q=80",
-    alt: "جلسة خارجية عصرية مع مسطح أخضر",
+    src: "/images/services/service-outdoor-seating.webp",
+    alt: "جلسة خارجية عصرية مع مسطح أخضر — مشروع مماثل في الرياض",
     category: "جلسات خارجية",
     label: "جلسة خارجية عصرية",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
-    alt: "نافورة مائية بتصميم معماري حديث",
+    src: "/images/services/service-waterfalls-fountains.webp",
+    alt: "نافورة مائية بتصميم معماري حديث في حديقة — مشروع مماثل بالرياض",
     category: "نوافير",
     label: "نافورة بتصميم عصري",
   },
   {
-    src: "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=1200&q=80",
-    alt: "مسطح ثيل طبيعي في حديقة منزلية",
+    src: "/images/misc/natural-grass-installation-and-supply.webp",
+    alt: "مسطح ثيل طبيعي في حديقة منزلية بالرياض",
     category: "ثيل طبيعي",
     label: "مسطح ثيل طبيعي",
   },
   {
-    src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-    alt: "حديقة معتنى بها مع ممرات مشاة",
+    src: "/images/services/service-walk-pathway-design.webp",
+    alt: "ممرات مشاة أنيقة في حديقة راقية — مشروع مماثل بالرياض",
     category: "حدائق",
     label: "حديقة بممرات أنيقة",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
-    alt: "برجولة خشبية توفر الظل لجلسة خارجية",
+    src: "/images/services/service-pergolas-shades.webp",
+    alt: "برجولة توفر الظل لجلسة خارجية — مشروع مماثل بالرياض",
     category: "برجولات",
-    label: "برجولة خشبية",
+    label: "برجولة وظلة خارجية",
   },
   {
-    src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
-    alt: "مساحة سطح منسقة بنباتات صحراوية",
+    src: "/images/services/service-rooftop-spaces.webp",
+    alt: "مساحة سطح منسقة بجلسات خارجية — مشروع مماثل بالرياض",
     category: "مساحات أسطح",
     label: "تنسيق سطح خارجي",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1200&q=80",
-    alt: "مساحة ثيل صناعي أخضر للحدائق والملاعب",
+    src: "/images/services/service-artificial-turf-grass-installation.webp",
+    alt: "مساحة ثيل صناعي أخضر للحدائق والملاعب — مشروع مماثل في الرياض",
     category: "ثيل صناعي",
     label: "مساحة ثيل صناعي",
   },
   {
-    src: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-    alt: "ممر تصاميم شلال في حديقة راقية",
-    category: "شلالات",
-    label: "شلال حديقة",
+    src: "/images/services/service-under-stair-landscaping-riyadh.webp",
+    alt: "تنسيق مساحة تحت الدرج بزراعة وتنظيم — مشروع مماثل بالرياض",
+    category: "حدائق",
+    label: "تنسيق تحت الدرج",
     tall: true,
   },
   {
-    src: "https://images.unsplash.com/photo-1596541223130-5d31a73fb6c6?auto=format&fit=crop&w=1200&q=80",
-    alt: "نظام ري يعمل على مسطح أخضر",
+    src: "/images/services/service-automatic-irrigation-installation-riyadh.webp",
+    alt: "نظام ري أوتوماتيكي يعمل على مسطح أخضر — تركيب شبكة ري بالرياض",
     category: "ري",
     label: "نظام ري آلي",
   },
   {
-    src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
-    alt: "داخلية فيلا عصرية بجلسة خارجية",
+    src: "/images/services/service-planter-boxes.webp",
+    alt: "أحواض زراعية منسقة في مساحة خارجية — مشروع مماثل بالرياض",
     category: "فلل",
-    label: "جلسة فيلا عصرية",
+    label: "أحواض زراعية منسقة",
   },
 ];

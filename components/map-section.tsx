@@ -3,7 +3,7 @@
 "use client";
 
 import { MapPin } from "lucide-react";
-import { mapEmbedUrl } from "@/lib/site";
+import { mapEmbedUrl, mapDirectionsUrl, site } from "@/lib/site";
 import { trackEvent } from "./analytics";
 
 export default function MapSection() {
@@ -25,13 +25,13 @@ export default function MapSection() {
                 المعاينة وسنصل إليك في أي حي تسكنه.
               </p>
               <div className="mt-6 space-y-3 text-sm">
-                <p className="flex items-center gap-3 text-ink">
-                  <MapPin className="h-4 w-4 text-brand" />
-                  الرياض، المملكة العربية السعودية
+                <p className="flex items-start gap-3 text-ink">
+                  <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-brand" />
+                  <span>{site.address}</span>
                 </p>
               </div>
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Riyadh%2C+Saudi+Arabia"
+                href={mapDirectionsUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent("map_interaction", { label: "open-maps" })}
@@ -43,10 +43,11 @@ export default function MapSection() {
             <div className="relative min-h-[320px]">
               <iframe
                 src={mapEmbedUrl()}
-                title="خريطة الرياض"
+                title="خريطة موقع شركة بيت الأخضر — المساني، الرياض"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full border-0"
                 referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
               />
             </div>
           </div>

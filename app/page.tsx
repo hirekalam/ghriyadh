@@ -222,7 +222,7 @@ export default function HomePage() {
             <div className="relative">
               <div className="overflow-hidden shape-media">
                 <Image
-                  src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
+                  src="/images/misc/garden-landscaping.webp"
                   alt="حديقة منسقة بمسطح أخضر وممرات أنيقة"
                   width={1400}
                   height={1000}
@@ -426,7 +426,7 @@ export default function HomePage() {
           <div className="relative">
             <div className="overflow-hidden shape-media">
               <Image
-                src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=80"
+                src="/images/misc/why-green-house.webp"
                 alt="مساحة خارجية عصرية بإضاءة دافئة في المساء"
                 width={1400}
                 height={1000}

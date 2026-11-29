@@ -43,7 +43,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-07-12",
     readTime: "6 دقائق",
     image:
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-landscaping-riyadh.webp",
     imageAlt:
       "أفكار تنسيق حديقة فيلا في الرياض بمسطح أخضر وجلسات ونباتات متحملة للحرارة",
     relatedServices: ["garden-landscaping-riyadh", "outdoor-seating"],
@@ -98,7 +98,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-07-05",
     readTime: "5 دقائق",
     image:
-      "https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=1200&q=80",
+      "/images/misc/natural-grass-installation-and-supply.webp",
     imageAlt:
       "مقارنة الثيل الطبيعي والصناعي في حديقة بالرياض من حيث المظهر والصيانة والمياه",
     relatedServices: ["natural-grass", "artificial-grass"],
@@ -153,7 +153,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-06-28",
     readTime: "5 دقائق",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-villa-landscaipng-riyadh.webp",
     imageAlt:
       "نظام ري ذكي موفر للمياه يعمل في حديقة بالرياض",
     relatedServices: ["automatic-irrigation", "garden-landscaping-riyadh"],
@@ -208,7 +208,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-06-20",
     readTime: "6 دقائق",
     image:
-      "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-outdoor-seating.webp",
     imageAlt:
       "تصميم جلسة خارجية عصرية لفيلا في الرياض بمظلة وإنارة وخامات مقاومة للحرارة",
     relatedServices: ["outdoor-seating", "pergolas-shades"],
@@ -263,7 +263,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-06-10",
     readTime: "6 دقائق",
     image:
-      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-pergolas-shades.webp",
     imageAlt:
       "نباتات محلية متحملة للحرارة مناسبة لمناخ الرياض في حديقة منزلية",
     relatedServices: ["trees-palms-flowers", "garden-landscaping-riyadh"],
@@ -318,7 +318,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-05-30",
     readTime: "5 دقائق",
     image:
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-rooftop-spaces.webp",
     imageAlt:
       "تنسيق سطح فيلا في الرياض بجلسة عصرية ونباتات خفيفة متحملة للشمس",
     relatedServices: ["rooftop-landscaping", "outdoor-seating"],
@@ -373,7 +373,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-05-18",
     readTime: "5 دقائق",
     image:
-      "https://images.unsplash.com/photo-1596541223130-5d31a73fb6c6?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-automatic-irrigation-installation-riyadh.webp",
     imageAlt:
       "اختيار نظام ري مناسب لحديقة في الرياض بين الرشاشات والتنقيط",
     relatedServices: ["automatic-irrigation", "garden-landscaping-riyadh"],
@@ -428,7 +428,7 @@ export const blogPosts: BlogPost[] = [
     date: "2026-05-05",
     readTime: "4 دقائق",
     image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+      "/images/services/service-waterfalls-fountains.webp",
     imageAlt:
       "نافورة مائية عصرية في حديقة منزلية بالرياض مع إضاءة ليلية",
     relatedServices: ["waterfalls-fountains", "garden-landscaping-riyadh"],

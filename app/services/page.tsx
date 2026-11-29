@@ -9,9 +9,9 @@ import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "خدمات تنسيق حدائق بالرياض | شركة البيت الأخضر",
+  title: "أفضل شركة تنسيق حدائق بالرياض | البيت الأخضر",
   description:
-    "خدمات تنسيق الحدائق والمساحات الخارجية في الرياض: تصميم حدائق، تركيب ثيل طبيعي وصناعي، شلالات ونوافير، شبكات ري، جلسات خارجية، برجولات. اطلب استشارتك المجانية الآن.",
+    "البيت الأخضر — أفضل شركة تنسيق حدائق بالرياض. نقدم تصميم وتنفيذ حدائق فلل وجلسات خارجية وثيل صناعي وطبيعي وشلالات وشبكات ري. استشارة مجانية الآن.",
   path: "/services",
 });
 
@@ -25,9 +25,9 @@ export default function ServicesPage() {
 
       <PageHero
         eyebrow="خدماتنا"
-        title="خدمات تنسيق الحدائق بالرياض"
-        titleEn="Our Services"
-        description="من التصميم إلى التنفيذ، نقدم مجموعة متكاملة من الخدمات لتنسيق المساحات الخارجية في الرياض. اختر الخدمة المناسبة لمساحتك أو اطلب استشارة متكاملة."
+        title="أفضل شركة تنسيق حدائق بالرياض"
+        titleEn="Best Landscaping Company in Riyadh"
+        description="نصمم وننفذ حدائق وجلسات ومساحات خارجية متكاملة في الرياض. اختر الخدمة المناسبة لمساحتك أو اطلب استشارة مجانية الآن."
         crumbs={[{ label: "الخدمات" }]}
       />
 
@@ -36,7 +36,7 @@ export default function ServicesPage() {
           <div className="mx-auto max-w-3xl text-center">
             <span className="eyebrow-ar inline-flex">ماذا نقدم</span>
             <h2 className="text-3xl font-bold leading-tight text-ink sm:text-4xl">
-              خطة متكاملة لمساحتك الخارجية
+              خدمات تنسيق حدائق متكاملة في الرياض
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-muted">
               لا نكتفي بخدمة واحدة؛ ننظر إلى مساحتك الخارجية كمنظومة متكاملة

@@ -41,8 +41,8 @@ export default function ContactPage() {
     {
       icon: MapPin,
       title: "الموقع",
-      value: "الرياض، المملكة العربية السعودية",
-      href: "https://www.google.com/maps/search/?api=1&query=Riyadh%2C+Saudi+Arabia",
+      value: site.addressShort,
+      href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`,
       label: "عرض على الخريطة",
       external: true,
     },

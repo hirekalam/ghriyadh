@@ -146,12 +146,12 @@ export const services: Service[] = [
         a: "تواصل معنا عبر الهاتف أو واتساب، نخبرك بخطواتنا ثم نحدد موعداً لمعاينة المساحة ووضع التصور المناسب لك.",
       },
     ],
-    image: "/images/service-garden-landscaping.webp",
+    image: "/images/services/service-landscaping-riyadh.webp",
     imageAlt:
       "تصميم حديقة سكنية منسقة بالرياض بمسطح عشبي أخضر وممرات ونباتات محلية",
     gallery: [
       "/images/service-garden-design.jpg",
-      "/images/service-natural-turf.webp",
+      "/images/misc/natural-grass-installation-and-supply.webp",
       "/images/project-2.jpg",
     ],
     keywords: [
@@ -259,7 +259,7 @@ export const services: Service[] = [
         a: "المعاينة الميدانية تجيب على ذلك: نفحص البنية والعزل والتصريف ونقرر معاً الجاهزية وخطة العمل.",
       },
     ],
-    image: "/images/service-outdoor-and-seating-area.jpg",
+    image: "/images/services/service-outdoor-seating.webp",
     imageAlt: "تنسيق سطح فيلا في الرياض بجلسة عصرية ونباتات متحملة للحرارة",
     gallery: [
       "/images/service-shade-structures.jpg",
@@ -387,12 +387,12 @@ export const services: Service[] = [
         a: "الارتفاع المنخفض (25-30مم) يناسب الجلسات والممرات، والمتوسط للحدائق، والطويل للملاعب والأماكن كثيفة الاستخدام.",
       },
     ],
-    image: "/images/service-artificial-turf.webp",
+    image: "/images/services/service-artificial-turf-grass-installation.webp",
     imageAlt: "تركيب ثيل صناعي أخضر في حديقة بالرياض مقاوم لأشعة الشمس",
     gallery: [
       "/images/service-artificial-grass.jpg",
       "/images/service-football.webp",
-      "/images/service-natural-turf.webp",
+      "/images/misc/natural-grass-installation-and-supply.webp",
     ],
     keywords: [
       "تركيب ثيل صناعي بالرياض",
@@ -497,11 +497,11 @@ export const services: Service[] = [
         a: "نعم، لكن نختار أصنافاً تتحمل الظل الجزئي ونراعي تقليل الاحتياج للشمس عند اختيار النوع.",
       },
     ],
-    image: "/images/service-natural-turf.webp",
+    image: "/images/misc/natural-grass-installation-and-supply.webp",
     imageAlt: "تركيب ثيل طبيعي أخضر في حديقة فيلا بالرياض",
     gallery: [
       "/images/service-natural-grass.jpg",
-      "/images/service-garden-landscaping.webp",
+      "/images/services/service-landscaping-riyadh.webp",
       "/images/project-4.jpg",
     ],
     keywords: [
@@ -619,11 +619,11 @@ export const services: Service[] = [
         a: "نعم، نوفر تصاميم جدارية ومدمجة تناسب المساحات الصغيرة دون أن تشغل حيزاً كبيراً.",
       },
     ],
-    image: "/images/service-waterfalls-fauntains.jpg",
+    image: "/images/services/service-waterfalls-fountains.webp",
     imageAlt: "نافورة مائية عصرية بإضاءة في حديقة فيلا بالرياض",
     gallery: [
       "/images/service-garden-design.jpg",
-      "/images/service-outdoor-and-seating-area.jpg",
+      "/images/services/service-outdoor-seating.webp",
       "/images/hero-garden-path.jpg",
     ],
     keywords: [
@@ -742,12 +742,12 @@ export const services: Service[] = [
         a: "نعم، هذا من أهم مزايا الري الأوتوماتيكي؛ يعمل بجدول مبرمج دون تدخل منك، ويمكن متابعته عن بعد في الأنظمة الذكية.",
       },
     ],
-    image: "/images/service-automatic-irrigation.jpg",
+    image: "/images/services/service-automatic-irrigation-installation-riyadh.webp",
     imageAlt: "شبكة ري أوتوماتيكية تعمل على مسطح أخضر في حديقة بالرياض",
     gallery: [
       "/images/blog-irrigation.jpg",
-      "/images/service-natural-turf.webp",
-      "/images/service-garden-landscaping.webp",
+      "/images/misc/natural-grass-installation-and-supply.webp",
+      "/images/services/service-landscaping-riyadh.webp",
     ],
     keywords: [
       "تركيب شبكات ري بالرياض",
@@ -852,11 +852,11 @@ export const services: Service[] = [
         a: "نعم، نراعي كثافة الاستخدام عند اختيار الخامات والمفروشات، ونوصي بمواد متينة للعائلات التي تستخدم الجلسة باستمرار.",
       },
     ],
-    image: "/images/service-outdoor-and-seating-area.jpg",
+    image: "/images/services/service-outdoor-seating.webp",
     imageAlt: "جلسة خارجية عصرية مريحة في حديقة فيلا بالرياض مع مظلة وإنارة",
     gallery: [
       "/images/service-shade-structures.jpg",
-      "/images/service-pergolas-and-awnings.jpg",
+      "/images/services/service-pergolas-shades.webp",
       "/images/service-garden-design.jpg",
     ],
     keywords: [
@@ -974,11 +974,11 @@ export const services: Service[] = [
         a: "نعم، نوفر خيارات إضاءة مدمجة أو معلقة تجعل البرجولة نقطة جذب ليلية في الحديقة.",
       },
     ],
-    image: "/images/service-pergolas-and-awnings.jpg",
+    image: "/images/services/service-pergolas-shades.webp",
     imageAlt: "تركيب برجولة خشبية توفر الظل لجلسة خارجية في حديقة بالرياض",
     gallery: [
       "/images/service-shade-structures.jpg",
-      "/images/service-outdoor-and-seating-area.jpg",
+      "/images/services/service-outdoor-seating.webp",
       "/images/project-2.jpg",
     ],
     keywords: [
@@ -1085,11 +1085,11 @@ export const services: Service[] = [
         a: "نعم، نقدم تصاميم تجمع بين الأحواض والمقاعد أو تضيف إنارة مدمجة لنتيجة معمارية متكاملة.",
       },
     ],
-    image: "/images/flowers-pots.webp",
+    image: "/images/services/service-planter-boxes.webp",
     imageAlt: "أحواض زراعية حديثة تنظم النباتات في مدخل فيلا بالرياض",
     gallery: [
       "/images/flowers-supply.webp",
-      "/images/service-planting-tree-palm-flowers.webp",
+      "/images/services/service-planting-tree-palm-flowers.webp",
       "/images/service-garden-design.jpg",
     ],
     keywords: [
@@ -1195,12 +1195,12 @@ export const services: Service[] = [
         a: "نعم، بعض الأشجار المثمرة تنمو جيداً في الرياض مع اختيار الأصناف المناسبة وتوفير العناية والري المناسبين.",
       },
     ],
-    image: "/images/service-planting-tree-palm-flowers.webp",
+    image: "/images/services/service-planting-tree-palm-flowers.webp",
     imageAlt: "زراعة نخيل وأشجار في حديقة فيلا بالرياض لخلق ظل وخضرة",
     gallery: [
       "/images/flowers-supply.webp",
-      "/images/flowers-pots.webp",
-      "/images/service-garden-landscaping.webp",
+      "/images/services/service-planter-boxes.webp",
+      "/images/services/service-landscaping-riyadh.webp",
     ],
     keywords: [
       "زراعة نخيل بالرياض",
@@ -1309,8 +1309,8 @@ export const services: Service[] = [
     imageAlt: "تنسيق المساحة تحت الدرج بنباتات ظليلة وأحواض أنيقة في الرياض",
     gallery: [
       "/images/service-garden-design.jpg",
-      "/images/flowers-pots.webp",
-      "/images/service-natural-turf.webp",
+      "/images/services/service-planter-boxes.webp",
+      "/images/misc/natural-grass-installation-and-supply.webp",
     ],
     keywords: [
       "تنسيق تحت الدرج بالرياض",
@@ -1416,9 +1416,9 @@ export const services: Service[] = [
     image: "/images/service-maintenance.jpg",
     imageAlt: "صيانة وتجميل حديقة في الرياض بالقص والري والتسميد الدوري",
     gallery: [
-      "/images/service-natural-turf.webp",
-      "/images/service-garden-landscaping.webp",
-      "/images/service-automatic-irrigation.jpg",
+      "/images/misc/natural-grass-installation-and-supply.webp",
+      "/images/services/service-landscaping-riyadh.webp",
+      "/images/services/service-automatic-irrigation-installation-riyadh.webp",
     ],
     keywords: [
       "صيانة حدائق بالرياض",
@@ -1538,9 +1538,9 @@ export const services: Service[] = [
     image: "/images/service-football.webp",
     imageAlt: "تصميم ملعب كرة قدم بالثيل الصناعي في فيلا بالرياض",
     gallery: [
-      "/images/service-artificial-turf.webp",
+      "/images/services/service-artificial-turf-grass-installation.webp",
       "/images/service-artificial-grass.jpg",
-      "/images/service-natural-turf.webp",
+      "/images/misc/natural-grass-installation-and-supply.webp",
     ],
     keywords: [
       "تصميم ملاعب كرة قدم بالرياض",

@@ -11,8 +11,7 @@ const SLIDE_MS = 7000;
 
 const slides = [
   {
-    image:
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=2000&q=80",
+    image: "/images/slider-images/service-landscaping-riyadh.webp",
     alt: "حديقة فيلا منسقة بالرياض بمسطح عشبي أخضر ونخيل وإضاءة دافئة",
     eyebrow: "حلول مدروسة للمساحات الخارجية في الرياض",
     pre: "تصميم المساحات الخارجية",
@@ -20,27 +19,24 @@ const slides = [
     sub: "حلول متكاملة لتنسيق الحدائق والمسطحات الخارجية في الرياض، تجمع بين الجمال والوظيفة وتراعي طبيعة المناخ السعودي.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=2000&q=80",
-    alt: "جلسة خارجية عصرية مع إضاءة دافئة في المساء",
+    image: "/images/slider-images/service-pergolas-shades.webp",
+    alt: "جلسة خارجية عصرية مع برجولة وإضاءة دافئة في المساء",
     eyebrow: "تنسيق حدائق الفلل والمسطحات",
     pre: "حديقة تعيش معك",
     gradient: "طوال العام",
     sub: "من التصميم إلى التنفيذ، نراعي تفاصيل مناخك واحتياجك اليومي لنقدم مساحة خضراء تدوم بأقل عناية.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=2000&q=80",
-    alt: "فيلا عصرية بحديقة وإضاءة خارجية دافئة في المساء",
+    image: "/images/slider-images/service-outdoor-seating.webp",
+    alt: "جلسة خارجية راقية في حديقة فيلا بالرياض",
     eyebrow: "جلسات خارجية وعناصر مائية",
     pre: "مساحات تُعاش",
     gradient: "لا تُرى فقط",
     sub: "برجولات وظلال وشلالات ونوافير مصممة بعناية لتمنحك أمسيات جميلة في الهواء الطلق.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80",
-    alt: "منزل حديث بمساحات خارجية خضراء منسقة",
+    image: "/images/slider-images/service-waterfalls-fountains.webp",
+    alt: "شلال مائي جميل في حديقة فيلا بالرياض",
     eyebrow: "ري ذكي ونباتات متأقلمة",
     pre: "جمال يدوم",
     gradient: "بعناية ذكية",

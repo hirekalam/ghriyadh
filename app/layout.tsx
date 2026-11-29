@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Tajawal, Manrope } from "next/font/google";
+import { Tajawal, Manrope, El_Messiri } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/header";
@@ -23,6 +23,13 @@ const manrope = Manrope({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
   variable: "--font-manrope",
+  display: "swap",
+});
+
+const elMessiri = El_Messiri({
+  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-el-messiri",
   display: "swap",
 });
 
@@ -75,7 +82,7 @@ export default function RootLayout({
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
-    <html lang="ar" dir="rtl" className={`${tajawal.variable} ${manrope.variable}`}>
+    <html lang="ar" dir="rtl" className={`${tajawal.variable} ${manrope.variable} ${elMessiri.variable}`}>
       <body className="font-sans text-ink antialiased">
         {gaId && (
           <>

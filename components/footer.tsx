@@ -57,8 +57,8 @@ export default function Footer() {
             >
               <Mail className="h-4 w-4" /> {site.email}
             </a>
-            <p className="flex items-center gap-3 text-white/80">
-              <MapPin className="h-4 w-4" /> {site.address}
+            <p className="flex items-start gap-3 text-white/80">
+              <MapPin className="h-4 w-4 mt-0.5 shrink-0" /> {site.address}
             </p>
           </div>
         </div>

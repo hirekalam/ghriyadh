@@ -16,8 +16,7 @@ export type SeoProps = {
   noindex?: boolean;
 };
 
-const DEFAULT_OG_IMAGE =
-  "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=80";
+const DEFAULT_OG_IMAGE = `${site.url}/images/slider-images/service-landscaping-riyadh.webp`;
 
 export function buildMetadata({
   title,
