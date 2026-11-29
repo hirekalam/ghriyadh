@@ -1088,7 +1088,7 @@ export const services: Service[] = [
     image: "/images/services/service-planter-boxes.webp",
     imageAlt: "أحواض زراعية حديثة تنظم النباتات في مدخل فيلا بالرياض",
     gallery: [
-      "/images/flowers-supply.webp",
+      "/images/misc/flowers-supplies.webp",
       "/images/services/service-planting-tree-palm-flowers.webp",
       "/images/services/service-villa-landscaipng-riyadh.webp",
     ],
@@ -1198,7 +1198,7 @@ export const services: Service[] = [
     image: "/images/services/service-planting-tree-palm-flowers.webp",
     imageAlt: "زراعة نخيل وأشجار في حديقة فيلا بالرياض لخلق ظل وخضرة",
     gallery: [
-      "/images/flowers-supply.webp",
+      "/images/misc/flowers-supplies.webp",
       "/images/services/service-planter-boxes.webp",
       "/images/services/service-landscaping-riyadh.webp",
     ],
