@@ -139,11 +139,11 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .card-surface {
-    @apply rounded-3xl border border-gold/20 bg-white/95 shadow-card backdrop-blur-sm transition-all duration-300;
+    @apply rounded-2xl border border-gold/20 bg-white shadow-[0_2px_20px_-6px_rgba(20,18,10,0.06)] transition-all duration-300;
   }
 
   .shape-media {
-    border-radius: 2.25rem 2.25rem 2.25rem 0.625rem;
+    border-radius: 1.25rem;
   }
 
   .link-underline {

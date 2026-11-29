@@ -43,11 +43,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   applicationName: `${site.name} | ${site.nameAr}`,
   icons: {
-    icon: [
-      { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/green-house-riyadh-favicon.webp", type: "image/webp" },
-    ],
-    apple: [{ url: "/green-house-riyadh-favicon.webp", type: "image/webp" }],
+    icon: [{ url: "/favicon.webp", type: "image/webp" }],
+    shortcut: [{ url: "/favicon.webp", type: "image/webp" }],
+    apple: [{ url: "/favicon.webp", type: "image/webp" }],
   },
   title: "تنسيق حدائق بالرياض | البيت الأخضر Green House",
   description:

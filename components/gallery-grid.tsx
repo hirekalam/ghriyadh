@@ -42,11 +42,10 @@ export default function GalleryGrid({ limit = 12 }: { limit?: number }) {
             role="tab"
             aria-selected={active === cat}
             onClick={() => setActive(cat)}
-            className={`rounded-2xl border px-4 py-2 text-sm font-semibold transition-all duration-300 ${
-              active === cat
-                ? "border-brand bg-brand text-white shadow-card"
-                : "border-forest/15 bg-white text-muted hover:border-brand/40 hover:text-brand"
-            }`}
+            className={`rounded-2xl border px-4 py-2 text-sm font-semibold transition-all duration-300 ${active === cat
+              ? "border-brand bg-brand text-white shadow-card"
+              : "border-forest/15 bg-white text-muted hover:border-brand/40 hover:text-brand"
+              }`}
           >
             {cat}
           </button>
@@ -68,12 +67,11 @@ export default function GalleryGrid({ limit = 12 }: { limit?: number }) {
                 width={800}
                 height={item.tall ? 1100 : 600}
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                className={`w-full object-cover transition-transform duration-700 group-hover:scale-105 ${
-                  item.tall ? "aspect-[3/4]" : "aspect-[4/3]"
-                }`}
+                className={`w-full object-cover transition-transform duration-700 group-hover:scale-105 ${item.tall ? "aspect-[3/4]" : "aspect-[4/3]"
+                  }`}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1F1706]/85 via-[#C9A227]/18 to-transparent opacity-55 transition-opacity duration-300 group-hover:opacity-100" />
-              <div className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-gold/25 transition-all duration-300 group-hover:ring-gold/60" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-gold/20 transition-all duration-300 group-hover:ring-gold/50" />
               <figcaption className="absolute inset-x-0 bottom-0 translate-y-3 p-5 text-start text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
                 <span className="text-xs font-semibold text-gold-soft">{item.category}</span>
                 <span className="block text-lg font-bold">{item.label}</span>

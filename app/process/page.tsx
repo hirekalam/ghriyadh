@@ -145,7 +145,7 @@ export default function ProcessPage() {
                       height={900}
                       className="aspect-[4/3] w-full object-cover"
                     />
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
                   </div>
                 </div>
               );
@@ -212,7 +212,7 @@ export default function ProcessPage() {
               height={900}
               className="aspect-[4/3] w-full object-cover"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
           </div>
         </div>
       </section>

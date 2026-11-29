@@ -15,11 +15,11 @@ export default function BlogCard({ post }: { post: BlogPost }) {
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#241A05]/60 via-[#C9A227]/12 to-transparent opacity-70" />
-          <span className="absolute top-4 right-4 rounded-2xl border border-gold/25 bg-white/95 px-3 py-1 text-xs font-semibold text-gold-deep shadow-sm">
+          <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+          <span className="absolute top-4 right-4 rounded-xl border border-gold/25 bg-white/95 px-3 py-1 text-xs font-semibold text-gold-deep shadow-sm">
             {post.category}
           </span>
-          <span className="absolute inset-x-0 bottom-0 h-1 bg-gold-gradient opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+          <span className="absolute inset-x-0 bottom-0 h-0.5 bg-gold-gradient opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
         </div>
         <div className="p-6">
           <div className="flex items-center gap-4 text-xs text-muted">

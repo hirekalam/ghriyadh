@@ -110,9 +110,8 @@ export default function HeroSlider() {
       {slides.map((s, i) => (
         <div
           key={s.image}
-          className={`absolute inset-0 transition-opacity duration-[1200ms] ease-out ${
-            i === index ? "opacity-100" : "opacity-0"
-          }`}
+          className={`absolute inset-0 transition-opacity duration-[1200ms] ease-out ${i === index ? "opacity-100" : "opacity-0"
+            }`}
           aria-hidden={i !== index}
         >
           <Image
@@ -122,17 +121,14 @@ export default function HeroSlider() {
             priority={i === 0}
             sizes="100vw"
             loading="eager"
-            className={`object-cover ${
-              i === index && !reduced ? "animate-hero-zoom" : ""
-            }`}
+            className={`object-cover ${i === index && !reduced ? "animate-hero-zoom" : ""
+              }`}
           />
         </div>
       ))}
 
-      <div className="absolute inset-0 bg-gradient-to-b from-[#171206]/80 via-[#2E2208]/25 to-[#140F04]/90" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(201,162,39,0.16)_0%,rgba(20,15,4,0.62)_85%)]" />
-      <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(201,162,39,0.22)_0%,transparent_45%,rgba(154,117,24,0.18)_100%)]" />
-      <div className="bg-gold-glow absolute inset-0" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/15 to-black/55" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_30%,rgba(201,162,39,0.12),transparent_60%)]" />
 
       <div className="container-site relative z-10 pb-32 pt-32">
         <div key={index} className="max-w-2xl">

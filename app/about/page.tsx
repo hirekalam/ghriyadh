@@ -90,7 +90,7 @@ export default function AboutPage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
             </div>
             <div className="absolute -bottom-6 -right-4 hidden rounded-3xl border border-forest/10 bg-white p-6 shadow-lift sm:block">
               <p className="text-xl font-bold text-brand">الرياض</p>
@@ -141,7 +141,7 @@ export default function AboutPage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
             </div>
           </div>
           <div className="order-1 lg:order-2">
@@ -233,7 +233,7 @@ export default function AboutPage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
             </div>
           </div>
           <div className="order-1 lg:order-2">

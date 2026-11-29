@@ -140,7 +140,7 @@ export default async function ServicePage({ params }: Props) {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -345,7 +345,7 @@ export default async function ServicePage({ params }: Props) {
                   height={750}
                   className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/50 via-[#C9A227]/12 to-transparent opacity-70 transition-opacity duration-300 group-hover:opacity-90" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-30" />
               </div>
             ))}
           </div>

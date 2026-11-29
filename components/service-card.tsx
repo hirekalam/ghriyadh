@@ -31,8 +31,8 @@ export function ServiceCard({
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#241A05]/70 via-[#C9A227]/15 to-transparent opacity-75 transition-opacity duration-300 group-hover:opacity-90" />
-          <span className="absolute inset-x-0 bottom-0 h-1 bg-gold-gradient opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent opacity-60 transition-opacity duration-300 group-hover:opacity-40" />
+          <span className="absolute inset-x-0 bottom-0 h-0.5 bg-gold-gradient opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
         </div>
         <div className="p-6">
           <h3 className="text-xl font-bold text-ink transition-colors group-hover:text-gold-deep">

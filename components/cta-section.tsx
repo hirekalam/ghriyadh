@@ -22,10 +22,10 @@ export default function CtaSection({
             src={image}
             alt="مساحة خارجية منسقة بإضاءة دافئة"
             fill
-            className="object-cover opacity-35"
+            className="object-cover opacity-45"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#161105]/95 via-[#2C2108]/75 to-[#9A7518]/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#14110A]/85 via-[#1C170C]/60 to-[#14110A]/45" />
           <div className="bg-gold-glow absolute inset-0" />
           <div className="relative mx-auto max-w-3xl px-6 py-20 text-center sm:py-28">
             <h2 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
