@@ -624,7 +624,7 @@ export const services: Service[] = [
     gallery: [
       "/images/services/service-villa-landscaipng-riyadh.webp",
       "/images/services/service-outdoor-seating.webp",
-      "/images/hero-garden-path.jpg",
+      "/images/services/service-walk-pathway-design.webp",
     ],
     keywords: [
       "تركيب شلالات بالرياض",
@@ -745,7 +745,7 @@ export const services: Service[] = [
     image: "/images/services/service-automatic-irrigation-installation-riyadh.webp",
     imageAlt: "شبكة ري أوتوماتيكية تعمل على مسطح أخضر في حديقة بالرياض",
     gallery: [
-      "/images/blog-irrigation.jpg",
+      "/images/services/service-automatic-irrigation-installation-riyadh.webp",
       "/images/misc/natural-grass-installation-and-supply.webp",
       "/images/services/service-landscaping-riyadh.webp",
     ],
