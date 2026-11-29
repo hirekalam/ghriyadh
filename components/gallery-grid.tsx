@@ -72,9 +72,10 @@ export default function GalleryGrid({ limit = 12 }: { limit?: number }) {
                   item.tall ? "aspect-[3/4]" : "aspect-[4/3]"
                 }`}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-forest/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1F1706]/85 via-[#C9A227]/18 to-transparent opacity-55 transition-opacity duration-300 group-hover:opacity-100" />
+              <div className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-gold/25 transition-all duration-300 group-hover:ring-gold/60" />
               <figcaption className="absolute inset-x-0 bottom-0 translate-y-3 p-5 text-start text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-                <span className="text-xs font-semibold text-lime-leaf">{item.category}</span>
+                <span className="text-xs font-semibold text-gold-soft">{item.category}</span>
                 <span className="block text-lg font-bold">{item.label}</span>
               </figcaption>
             </button>
@@ -84,7 +85,7 @@ export default function GalleryGrid({ limit = 12 }: { limit?: number }) {
 
       {lightbox && (
         <div
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-forest/90 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-[70] flex items-center justify-center bg-[#140F04]/95 p-4 backdrop-blur-md"
           role="dialog"
           aria-modal="true"
           aria-label={lightbox.label}

@@ -8,9 +8,10 @@ import { breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "من نحن | شركة تنسيق حدائق بالرياض",
+  title: "من نحن | شركة البيت الأخضر لتصميم المساحات الخارجية بالرياض",
   description:
-    "تعرف على البيت الأخضر، شركة تنسيق حدائق في الرياض تقدم حلولاً متكاملة للمساحات الخارجية بجودة عالية ومراعاة كاملة للمناخ السعودي. استكشف رؤيتنا وأسلوبنا.",
+    "تعرف على قصة ورؤية شركة البيت الأخضر (Green House) في الرياض: فلسفة التصميم المعماري للحدائق، جودة التنفيذ، والالتزام بمعايير المناخ السعودي.",
+  keywords: "من نحن البيت الأخضر، شركة بيت الأخضر الرياض، رؤية البيت الأخضر",
   path: "/about",
 });
 
@@ -81,7 +82,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="relative">
-            <div className="overflow-hidden shape-media">
+            <div className="relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift">
               <Image
                 src="/images/misc/about.webp"
                 alt="مساحة خارجية منسقة بعناية في فيلا حديثة"
@@ -89,6 +90,7 @@ export default function AboutPage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
             </div>
             <div className="absolute -bottom-6 -right-4 hidden rounded-3xl border border-forest/10 bg-white p-6 shadow-lift sm:block">
               <p className="text-xl font-bold text-brand">الرياض</p>
@@ -131,7 +133,7 @@ export default function AboutPage() {
       <section className="section-pad">
         <div className="container-site grid items-center gap-12 lg:grid-cols-2">
           <div className="relative order-2 lg:order-1">
-            <div className="overflow-hidden shape-media">
+            <div className="relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift">
               <Image
                 src="/images/misc/vision.webp"
                 alt="جلسة خارجية عصرية بمساحة خضراء"
@@ -139,6 +141,7 @@ export default function AboutPage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
             </div>
           </div>
           <div className="order-1 lg:order-2">
@@ -222,7 +225,7 @@ export default function AboutPage() {
       <section className="section-pad">
         <div className="container-site grid items-center gap-12 lg:grid-cols-2">
           <div className="relative order-2 lg:order-1">
-            <div className="overflow-hidden shape-media">
+            <div className="relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift">
               <Image
                 src="/images/misc/vision.webp"
                 alt="جلسة خارجية عصرية بمساحة خضراء"
@@ -230,6 +233,7 @@ export default function AboutPage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
             </div>
           </div>
           <div className="order-1 lg:order-2">

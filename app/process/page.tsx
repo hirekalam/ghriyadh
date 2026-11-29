@@ -8,9 +8,10 @@ import { breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "آلية عمل تنسيق الحدائق بالرياض | البيت الأخضر",
+  title: "آلية العمل ومراحل تنفيذ مشاريع الحدائق بالرياض | البيت الأخضر",
   description:
-    "تعرف على آلية عمل البيت الأخضر في تنسيق الحدائق بالرياض: من الاستشارة والمعاينة إلى التصميم والتنفيذ واللمسات النهائية بخطوات واضحة ومنظمة.",
+    "خطوات تنفيذ مشروعك من المعاينة الميدانية والتصميم الهندسي إلى التركيب والتسليم النهائي في الرياض وفق جدول زمني واضح ومحدد.",
+  keywords: "مراحل تنفيذ الحدائق، آلية عمل تنسيق الحدائق، خطوات تصميم حديقة الرياض",
   path: "/process",
 });
 
@@ -131,7 +132,7 @@ export default function ProcessPage() {
                     </ul>
                   </div>
                   <div
-                    className={`overflow-hidden shape-media ${reversed ? "lg:order-1" : ""}`}
+                    className={`relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift ${reversed ? "lg:order-1" : ""}`}
                   >
                     <Image
                       src={
@@ -144,6 +145,7 @@ export default function ProcessPage() {
                       height={900}
                       className="aspect-[4/3] w-full object-cover"
                     />
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
                   </div>
                 </div>
               );
@@ -202,7 +204,7 @@ export default function ProcessPage() {
               ))}
             </ul>
           </div>
-          <div className="overflow-hidden shape-media">
+          <div className="relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift">
             <Image
               src="/images/misc/about.webp"
               alt="مراحل تنفيذ تنسيق حديقة في الرياض من التجهيز إلى الزراعة"
@@ -210,6 +212,7 @@ export default function ProcessPage() {
               height={900}
               className="aspect-[4/3] w-full object-cover"
             />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
           </div>
         </div>
       </section>

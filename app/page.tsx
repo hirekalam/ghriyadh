@@ -220,7 +220,7 @@ export default function HomePage() {
         <div className="container-site grid items-center gap-12 lg:grid-cols-2">
           <Reveal className="order-2 lg:order-1">
             <div className="relative">
-              <div className="overflow-hidden shape-media">
+              <div className="relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift">
                 <Image
                   src="/images/misc/garden-landscaping.webp"
                   alt="حديقة منسقة بمسطح أخضر وممرات أنيقة"
@@ -228,6 +228,7 @@ export default function HomePage() {
                   height={1000}
                   className="aspect-[7/5] w-full object-cover"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/50 via-[#C9A227]/12 to-transparent" />
               </div>
               <div className="absolute -bottom-6 -left-4 hidden rounded-3xl border border-forest/10 bg-white p-6 shadow-lift sm:block">
                 <Leaf className="h-8 w-8 text-brand" strokeWidth={1.6} />
@@ -424,7 +425,7 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="relative">
-            <div className="overflow-hidden shape-media">
+            <div className="relative overflow-hidden shape-media ring-1 ring-gold/40 shadow-gold">
               <Image
                 src="/images/misc/why-green-house.webp"
                 alt="مساحة خارجية عصرية بإضاءة دافئة في المساء"
@@ -432,6 +433,7 @@ export default function HomePage() {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/55 via-[#C9A227]/15 to-transparent" />
             </div>
             <div className="absolute -top-5 -right-5 hidden rounded-2xl bg-white px-5 py-4 shadow-lift lg:block">
               <p className="text-2xl font-bold text-brand">Riyadh</p>

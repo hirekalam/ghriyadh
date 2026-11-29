@@ -129,8 +129,9 @@ export default function HeroSlider() {
         </div>
       ))}
 
-      <div className="absolute inset-0 bg-gradient-to-b from-forest/85 via-forest/20 to-forest/90" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(5,43,18,0.5))]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#171206]/80 via-[#2E2208]/25 to-[#140F04]/90" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(201,162,39,0.16)_0%,rgba(20,15,4,0.62)_85%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(201,162,39,0.22)_0%,transparent_45%,rgba(154,117,24,0.18)_100%)]" />
       <div className="bg-gold-glow absolute inset-0" />
 
       <div className="container-site relative z-10 pb-32 pt-32">

@@ -153,8 +153,8 @@ export default function Header() {
           <div
             className={`flex items-center justify-between gap-4 transition-all duration-300 ease-out ${
               solid
-                ? "h-16 rounded-2xl border border-forest/10 bg-white/90 px-4 shadow-lift backdrop-blur-xl sm:h-[72px] sm:rounded-full sm:border-forest/10 sm:px-5"
-                : "h-[76px] border-b border-white/10 bg-transparent"
+                ? "h-16 rounded-2xl border border-gold/25 bg-white/92 px-4 shadow-lift backdrop-blur-xl sm:h-[72px] sm:rounded-full sm:border-gold/25 sm:px-5"
+                : "h-[76px] border-b border-gold/20 bg-transparent"
             }`}
           >
             <Logo onDark={!solid} />
@@ -178,7 +178,7 @@ export default function Header() {
                   >
                     {link.label}
                     {active && (
-                      <span className="absolute inset-x-4 -bottom-0.5 h-0.5 rounded-full bg-brand-gradient" />
+                      <span className="absolute inset-x-4 -bottom-0.5 h-0.5 rounded-full bg-gold-gradient" />
                     )}
                   </Link>
                 );

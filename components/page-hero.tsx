@@ -17,9 +17,9 @@ export default function PageHero({
   image?: string;
 }) {
   return (
-    <section className="relative overflow-hidden bg-forest pb-16 pt-36 text-white sm:pb-20">
-      <div className="absolute inset-0 opacity-[0.06]">
-        <div className="h-full w-full bg-[radial-gradient(circle_at_20%_20%,#367617_0,transparent_45%),radial-gradient(circle_at_80%_0%,#084A16_0,transparent_40%),radial-gradient(circle_at_70%_100%,#6AAB1A_0,transparent_45%)]" />
+    <section className="relative overflow-hidden border-b border-gold/25 bg-gradient-to-br from-[#061D0D] via-[#0A2611] to-[#1D1607] pb-16 pt-36 text-white sm:pb-20">
+      <div className="absolute inset-0 opacity-[0.08]">
+        <div className="h-full w-full bg-[radial-gradient(circle_at_20%_20%,#C9A227_0,transparent_45%),radial-gradient(circle_at_80%_0%,#084A16_0,transparent_40%),radial-gradient(circle_at_70%_100%,#D6B65A_0,transparent_45%)]" />
       </div>
       <div className="bg-gold-glow absolute inset-0" />
       <div className="absolute inset-0 text-white opacity-[0.04]">

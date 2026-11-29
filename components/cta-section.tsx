@@ -17,15 +17,15 @@ export default function CtaSection({
   return (
     <section className="section-pad">
       <div className="container-site">
-        <div className="relative overflow-hidden shape-media bg-forest">
+        <div className="relative overflow-hidden shape-media border border-gold/30 bg-[#141006] shadow-lift">
           <Image
             src={image}
             alt="مساحة خارجية منسقة بإضاءة دافئة"
             fill
-            className="object-cover opacity-30"
+            className="object-cover opacity-35"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/80 to-forest/40" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#161105]/95 via-[#2C2108]/75 to-[#9A7518]/30" />
           <div className="bg-gold-glow absolute inset-0" />
           <div className="relative mx-auto max-w-3xl px-6 py-20 text-center sm:py-28">
             <h2 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">

@@ -132,7 +132,7 @@ export default async function ServicePage({ params }: Props) {
             <p className="mt-4 text-sm leading-relaxed text-muted">{service.intro}</p>
           </div>
           <div className="relative">
-            <div className="overflow-hidden shape-media">
+            <div className="relative overflow-hidden shape-media ring-1 ring-gold/30 shadow-lift">
               <Image
                 src={service.image}
                 alt={service.imageAlt}
@@ -140,6 +140,7 @@ export default async function ServicePage({ params }: Props) {
                 height={1000}
                 className="aspect-[7/5] w-full object-cover"
               />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/45 via-[#C9A227]/12 to-transparent" />
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -336,7 +337,7 @@ export default async function ServicePage({ params }: Props) {
           <SectionHeading eyebrow="معرض" title="صور توضيحية للخدمة" />
           <div className="mt-12 grid gap-5 sm:grid-cols-3">
             {service.gallery.map((src, i) => (
-              <div key={src} className="group overflow-hidden rounded-2xl">
+              <div key={src} className="group relative overflow-hidden rounded-2xl ring-1 ring-gold/25 shadow-card">
                 <Image
                   src={src}
                   alt={`${service.title} في الرياض — ${service.keywords[0]}`}
@@ -344,6 +345,7 @@ export default async function ServicePage({ params }: Props) {
                   height={750}
                   className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241A05]/50 via-[#C9A227]/12 to-transparent opacity-70 transition-opacity duration-300 group-hover:opacity-90" />
               </div>
             ))}
           </div>

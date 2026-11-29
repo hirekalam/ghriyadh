@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --background: #f8faf7;
+  --background: #faf9f5;
   --foreground: #111812;
 }
 
@@ -123,11 +123,11 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-brand-gradient px-6 py-3.5 text-base font-semibold text-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lift focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2;
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-gold/30 bg-brand-gradient px-6 py-3.5 text-base font-semibold text-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-gold-light/60 hover:shadow-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-forest/15 bg-white px-6 py-3.5 text-base font-semibold text-forest transition-all duration-300 hover:border-forest/30 hover:bg-tint focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2;
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-gold/30 bg-white/95 px-6 py-3.5 text-base font-semibold text-forest shadow-subtle transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:bg-gold-soft/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
   }
 
   .btn-whatsapp {
@@ -135,11 +135,11 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .btn-light {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-white px-6 py-3.5 text-base font-semibold text-forest shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:bg-tint focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-forest;
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-gold-light/40 bg-white px-6 py-3.5 text-base font-semibold text-forest shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:bg-gold-soft/30 hover:shadow-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-forest;
   }
 
   .card-surface {
-    @apply rounded-3xl border border-forest/10 bg-white shadow-card;
+    @apply rounded-3xl border border-gold/20 bg-white/95 shadow-card backdrop-blur-sm transition-all duration-300;
   }
 
   .shape-media {

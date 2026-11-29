@@ -8,9 +8,10 @@ import { site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "تواصل معنا لتنسيق حدائق بالرياض | البيت الأخضر",
+  title: "تواصل معنا وحجز معاينة مجانية بالرياض | شركة بيت الأخضر",
   description:
-    "تواصل مع البيت الأخضر لتنسيق الحدائق في الرياض: هاتف 0557401773، واتساب، أو البريد riyadhgreenhouse@gmail.com. اطلب استشارتك المجانية وابدأ مشروعك الآن.",
+    "تواصل مع شركة بيت الأخضر في المساني، الرياض — هاتف 0557401773، واتساب، أو البريد riyadhgreenhouse@gmail.com لحجز معاينة مجانية وعرض سعر لمساحتك.",
+  keywords: "رقم شركة بيت الأخضر الرياض، عنوان بيت الأخضر المساني، حجز معاينة حدائق الرياض",
   path: "/contact",
 });
 
