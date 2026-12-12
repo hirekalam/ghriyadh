@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { footerAreas } from "@/lib/neighborhoods";
-import { site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
+import { mapDirectionsUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
 import { services } from "@/lib/services";
 import LeafPattern from "./leaf-pattern";
 import GardenPattern from "./garden-pattern";
@@ -57,9 +57,17 @@ export default function Footer() {
             >
               <Mail className="h-4 w-4" /> {site.email}
             </a>
-            <p className="flex items-start gap-3 text-white/80">
-              <MapPin className="h-4 w-4 mt-0.5 shrink-0" /> {site.address}
-            </p>
+            <address className="not-italic">
+              <a
+                href={mapDirectionsUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 text-white/80 transition-colors hover:text-lime-leaf"
+              >
+                <MapPin className="h-4 w-4 mt-0.5 shrink-0" />
+                <span>{site.address}</span>
+              </a>
+            </address>
           </div>
         </div>
 
@@ -132,7 +140,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-site flex flex-col items-center justify-between gap-4 py-6 text-sm text-white/60 md:flex-row">
           <p>
-            © {year} البيت الأخضر — Green House · الرياض، المملكة العربية السعودية
+            © {year} البيت الأخضر — Green House · الرياض {site.postalCode}، {site.country}
           </p>
           <a
             href="https://hirekalam.vercel.app/web-design-saudi-arabia"

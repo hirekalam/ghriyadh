@@ -1,4 +1,25 @@
-import { site } from "./site";
+import { mapDirectionsUrl, site } from "./site";
+import { services } from "./services";
+import { neighborhoods } from "./neighborhoods";
+
+export function postalAddressSchema() {
+  return {
+    "@type": "PostalAddress",
+    streetAddress: site.streetAddress,
+    addressLocality: site.city,
+    addressRegion: site.region,
+    postalCode: site.postalCode,
+    addressCountry: site.countryCode,
+  };
+}
+
+export function geoCoordinatesSchema() {
+  return {
+    "@type": "GeoCoordinates",
+    latitude: site.geo.latitude,
+    longitude: site.geo.longitude,
+  };
+}
 
 export function localBusinessJsonLd() {
   return {
@@ -6,38 +27,88 @@ export function localBusinessJsonLd() {
     "@type": ["LocalBusiness", "HomeAndConstructionBusiness", "ProfessionalService"],
     "@id": `${site.url}/#localbusiness`,
     name: `${site.nameFullAr} — ${site.name}`,
-    alternateName: `${site.name} - ${site.nameAr}`,
+    alternateName: [`${site.name} - ${site.nameAr}`, site.nameAr, site.name],
     description:
-      "تصميم وتنسيق الحدائق والمساحات الخارجية في الرياض، المملكة العربية السعودية. خدمات متكاملة من التصميم إلى التنفيذ مع مراعاة المناخ المحلي.",
+      "تصميم وتنسيق الحدائق والمساحات الخارجية في الرياض، الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية. خدمات متكاملة من التصميم إلى التنفيذ لجميع أحياء الرياض.",
     url: site.url,
     telephone: site.phoneTel,
     email: site.email,
-    logo: `${site.url}/green-house-riyadh-logo.webp`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${site.url}/green-house-riyadh-logo.webp`,
+    },
     priceRange: "$$",
+    currenciesAccepted: "SAR",
+    paymentAccepted: "Cash, Bank Transfer",
     image: [
       `${site.url}/images/slider-images/service-landscaping-riyadh.webp`,
       `${site.url}/images/slider-images/service-pergolas-shades.webp`,
     ],
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: site.streetAddress,
-      addressLocality: "الرياض",
-      addressRegion: "الرياض",
-      postalCode: site.postalCode,
-      addressCountry: "SA",
+    address: postalAddressSchema(),
+    geo: geoCoordinatesSchema(),
+    hasMap: mapDirectionsUrl(),
+    serviceArea: {
+      "@type": "GeoCircle",
+      geoMidpoint: geoCoordinatesSchema(),
+      geoRadius: "45000",
     },
-    hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`,
-    areaServed: {
-      "@type": "City",
-      name: "الرياض",
+    areaServed: [
+      {
+        "@type": "City",
+        name: site.city,
+        sameAs: "https://www.wikidata.org/wiki/Q3692",
+      },
+      {
+        "@type": "GeoCircle",
+        geoMidpoint: geoCoordinatesSchema(),
+        geoRadius: "45000",
+      },
+      ...neighborhoods.map((area) => ({
+        "@type": "Place",
+        name: `${area}، ${site.city}`,
+      })),
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "خدمات تنسيق الحدائق والمساحات الخارجية في الرياض",
+      itemListElement: services.map((s) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: s.title,
+          alternateName: s.titleEn,
+          description: s.short,
+          url: `${site.url}/services/${s.slug}`,
+        },
+      })),
     },
-    contactPoint: {
-      "@type": "ContactPoint",
-      telephone: site.phoneTel,
-      contactType: "customer service",
-      areaServed: "SA",
-      availableLanguage: ["ar", "en"],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: site.phoneTel,
+        email: site.email,
+        contactType: "customer service",
+        areaServed: site.countryCode,
+        availableLanguage: ["ar", "en"],
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: site.phoneTel,
+        contactType: "sales",
+        areaServed: site.countryCode,
+        availableLanguage: ["ar", "en"],
+      },
+    ],
+    potentialAction: {
+      "@type": "ReserveAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${site.url}/contact`,
+        inLanguage: "ar-SA",
+      },
+      name: "حجز معاينة مجانية لتنسيق الحدائق في الرياض",
     },
+    parentOrganization: { "@id": `${site.url}/#organization` },
     knowsAbout: [
       "تنسيق الحدائق",
       "تصميم المساحات الخارجية",
@@ -68,23 +139,28 @@ export function websiteJsonLd() {
         "@id": `${site.url}/#organization`,
         url: site.url,
         name: brandName,
-        logo: `${site.url}/green-house-riyadh-logo.webp`,
+        alternateName: [site.nameAr, site.name],
+        logo: {
+          "@type": "ImageObject",
+          url: `${site.url}/green-house-riyadh-logo.webp`,
+        },
         telephone: site.phoneTel,
         email: site.email,
         contactPoint: {
           "@type": "ContactPoint",
           telephone: site.phoneTel,
+          email: site.email,
           contactType: "customer service",
-          areaServed: "SA",
+          areaServed: site.countryCode,
           availableLanguage: ["ar", "en"],
         },
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: site.streetAddress,
-          addressLocality: "الرياض",
-          addressRegion: "الرياض",
-          postalCode: site.postalCode,
-          addressCountry: "SA",
+        address: postalAddressSchema(),
+        location: {
+          "@type": "Place",
+          name: brandName,
+          address: postalAddressSchema(),
+          geo: geoCoordinatesSchema(),
+          hasMap: mapDirectionsUrl(),
         },
         sameAs: [],
       },
@@ -119,16 +195,26 @@ export function serviceJsonLd(service: {
     description: service.short,
     url: `${site.url}/services/${service.slug}`,
     serviceType: service.titleEn,
-    areaServed: {
-      "@type": "City",
-      name: "الرياض",
-    },
+    areaServed: [
+      {
+        "@type": "City",
+        name: site.city,
+      },
+      {
+        "@type": "GeoCircle",
+        geoMidpoint: geoCoordinatesSchema(),
+        geoRadius: "45000",
+      },
+    ],
     provider: {
       "@type": ["LocalBusiness", "ProfessionalService"],
-      name: `${site.name} - ${site.nameAr}`,
+      "@id": `${site.url}/#localbusiness`,
+      name: `${site.nameFullAr} — ${site.name}`,
       telephone: site.phoneTel,
       email: site.email,
       url: site.url,
+      address: postalAddressSchema(),
+      geo: geoCoordinatesSchema(),
     },
   };
 }
@@ -156,7 +242,7 @@ export function blogJsonLd(post: {
   slug: string;
   category?: string;
 }) {
-  const publisherName = `${site.name} - ${site.nameAr}`;
+  const publisherName = `${site.nameFullAr} — ${site.name}`;
   const canonical = `${site.url}/blog/${post.slug}`;
   return {
     "@context": "https://schema.org",
@@ -175,11 +261,17 @@ export function blogJsonLd(post: {
     ...(post.category ? { articleSection: post.category } : {}),
     author: {
       "@type": "Organization",
+      "@id": `${site.url}/#organization`,
       name: publisherName,
     },
     publisher: {
       "@type": "Organization",
+      "@id": `${site.url}/#organization`,
       name: publisherName,
+      logo: {
+        "@type": "ImageObject",
+        url: `${site.url}/green-house-riyadh-logo.webp`,
+      },
     },
   };
 }

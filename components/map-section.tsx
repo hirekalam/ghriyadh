@@ -1,9 +1,7 @@
 "use client";
 
-"use client";
-
-import { MapPin } from "lucide-react";
-import { mapEmbedUrl, mapDirectionsUrl, site } from "@/lib/site";
+import { ExternalLink, Mail, MapPin, Navigation, Phone } from "lucide-react";
+import { mapEmbedUrl, mapDirectionsUrl, mapRouteUrl, site } from "@/lib/site";
 import { trackEvent } from "./analytics";
 
 export default function MapSection() {
@@ -21,29 +19,63 @@ export default function MapSection() {
                 نخدم الرياض وجميع أحيائها
               </h2>
               <p className="mt-4 leading-relaxed text-muted">
-                نتطلع لمعاينة مساحتك أينما كنت في الرياض. تواصل معنا لتحديد موعد
-                المعاينة وسنصل إليك في أي حي تسكنه.
+                انطلاقاً من مقرنا على {site.addressShort}، نصل لمعاينة مساحتك
+                وتنسيق حديقتك في جميع أحياء جنوب وشمال وشرق وغرب الرياض.
               </p>
-              <div className="mt-6 space-y-3 text-sm">
-                <p className="flex items-start gap-3 text-ink">
+              <address className="mt-6 space-y-3 text-sm not-italic">
+                <p className="flex items-start gap-3 font-medium text-ink">
                   <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-brand" />
                   <span>{site.address}</span>
                 </p>
+                <p className="flex items-center gap-3 text-ink">
+                  <Phone className="h-4 w-4 shrink-0 text-brand" />
+                  <a
+                    href={`tel:${site.phoneTel}`}
+                    dir="ltr"
+                    onClick={() => trackEvent("phone_click", { label: "map-section" })}
+                    className="font-semibold hover:text-brand hover:underline"
+                  >
+                    {site.phoneDisplay}
+                  </a>
+                </p>
+                <p className="flex items-center gap-3 text-ink">
+                  <Mail className="h-4 w-4 shrink-0 text-brand" />
+                  <a
+                    href={`mailto:${site.email}`}
+                    dir="ltr"
+                    className="hover:text-brand hover:underline"
+                  >
+                    {site.email}
+                  </a>
+                </p>
+              </address>
+              <div className="mt-6 flex flex-wrap items-center gap-5">
+                <a
+                  href={mapDirectionsUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent("map_interaction", { label: "open-maps" })}
+                  className="inline-flex items-center gap-2 font-semibold text-brand hover:underline"
+                >
+                  <ExternalLink className="h-4 w-4" />
+                  فتح الموقع على خرائط جوجل
+                </a>
+                <a
+                  href={mapRouteUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent("map_interaction", { label: "get-directions" })}
+                  className="inline-flex items-center gap-2 font-semibold text-ink hover:text-brand hover:underline"
+                >
+                  <Navigation className="h-4 w-4 text-brand" />
+                  الحصول على الاتجاهات
+                </a>
               </div>
-              <a
-                href={mapDirectionsUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackEvent("map_interaction", { label: "open-maps" })}
-                className="mt-6 inline-flex items-center gap-2 font-semibold text-brand hover:underline"
-              >
-                فتح الموقع على خرائط جوجل
-              </a>
             </div>
             <div className="relative min-h-[320px]">
               <iframe
                 src={mapEmbedUrl()}
-                title="خريطة موقع شركة بيت الأخضر — المساني، الرياض"
+                title={`خريطة موقع ${site.nameFullAr} — ${site.addressShort}`}
                 loading="lazy"
                 className="absolute inset-0 h-full w-full border-0"
                 referrerPolicy="no-referrer-when-downgrade"

@@ -37,6 +37,10 @@ export function buildMetadata({
     keywords,
     alternates: {
       canonical: url,
+      languages: {
+        "ar-SA": url,
+        "x-default": url,
+      },
     },
     robots: {
       index: !noindex,

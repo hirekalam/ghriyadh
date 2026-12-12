@@ -5,22 +5,30 @@ export const site = {
   tagline: "تصميم وتنسيق المساحات الخارجية في الرياض",
   city: "الرياض",
   cityEn: "Riyadh",
+  region: "الرياض",
+  regionCode: "SA-01",
   country: "المملكة العربية السعودية",
+  countryCode: "SA",
   // Full verified address — matches Google Business Profile
-  address: "شركة بيت الأخضر، بالقرب من منتجع الموسى، 7259 طريق فرع الطريق الدائري الجنوبي، المساني، 2743، الرياض 14711",
-  addressShort: "المساني، الرياض 14711",
-  streetAddress: "7259 طريق فرع الطريق الدائري الجنوبي",
-  district: "المساني",
-  postalCode: "14711",
-  additionalCode: "2743",
+  address: "الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية",
+  addressShort: "الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675",
+  addressEn: "Southern Ring Road, Exit 22, Riyadh 12675, Saudi Arabia",
+  streetAddress: "الطريق الدائري الجنوبي، مخرج ٢٢",
+  streetAddressEn: "Southern Ring Road, Exit 22",
+  postalCode: "12675",
+  geo: {
+    latitude: 24.58582,
+    longitude: 46.71821,
+  },
   phoneDisplay: "0557401773",
   phoneTel: "+966557401773",
   whatsapp: "966557401773",
   email: "riyadhgreenhouse@gmail.com",
   url: "https://www.greenhouseriyadh.com",
-  // Google Maps query pointing to the exact address
-  mapQuery: "شركة بيت الأخضر، 7259 طريق فرع الطريق الدائري الجنوبي، المساني، الرياض",
-  mapEmbedQuery: "7259+%D8%B7%D8%B1%D9%8A%D9%82+%D9%81%D8%B1%D8%B9+%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82+%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A+%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%2C+%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%86%D9%8A%2C+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6+14711",
+  // Google Maps query pointing to the exact verified address
+  mapQuery: "الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية",
+  mapEmbedQuery:
+    "%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82+%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A+%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%8C+%D9%85%D8%AE%D8%B1%D8%AC+%D9%A2%D9%A2%D8%8C+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6+12675%D8%8C+%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9+%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
 };
 
 export const navLinks = [
@@ -43,9 +51,13 @@ export const defaultWhatsappMsg =
   "السلام عليكم، أرغب في الاستفسار عن خدمات تنسيق الحدائق في الرياض.";
 
 export function mapEmbedUrl() {
-  return `https://www.google.com/maps?q=${site.mapEmbedQuery}&output=embed`;
+  return `https://www.google.com/maps?q=${site.mapEmbedQuery}&hl=ar&z=15&output=embed`;
 }
 
 export function mapDirectionsUrl() {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`;
+}
+
+export function mapRouteUrl() {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(site.mapQuery)}`;
 }

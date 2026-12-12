@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { MapPin } from "lucide-react";
 import { neighborhoods } from "@/lib/neighborhoods";
+import { site } from "@/lib/site";
 
 export default function LocalAreas() {
   return (
@@ -12,7 +13,7 @@ export default function LocalAreas() {
         <div>
           <h3 className="text-lg font-bold text-ink">نخدم جميع أحياء الرياض</h3>
           <p className="text-sm text-muted">
-            من شمال الرياض إلى جنوبها، نصل إلى مساحتك أينما كانت.
+            انطلاقاً من مقرنا في {site.addressShort}، نصل إلى مساحتك أينما كانت في الرياض.
           </p>
         </div>
       </div>

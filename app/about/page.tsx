@@ -6,12 +6,14 @@ import PageHero from "@/components/page-hero";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata = buildMetadata({
   title: "من نحن | شركة البيت الأخضر لتصميم المساحات الخارجية بالرياض",
   description:
-    "تعرف على قصة ورؤية شركة البيت الأخضر (Green House) في الرياض: فلسفة التصميم المعماري للحدائق، جودة التنفيذ، والالتزام بمعايير المناخ السعودي.",
-  keywords: "من نحن البيت الأخضر، شركة بيت الأخضر الرياض، رؤية البيت الأخضر",
+    "تعرف على قصة ورؤية شركة البيت الأخضر (Green House) في الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675: فلسفة التصميم المعماري للحدائق وجودة التنفيذ في الرياض.",
+  keywords:
+    "من نحن البيت الأخضر، شركة بيت الأخضر الرياض 12675، عنوان البيت الأخضر مخرج 22، رؤية البيت الأخضر",
   path: "/about",
 });
 
@@ -76,9 +78,9 @@ export default function AboutPage() {
               العملية والوعي الكامل بالمناخ السعودي.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-muted">
-              نعمل اليوم على تغطية احتياجات أصحاب الفلل والمنازل في مختلف أحياء
-              الرياض، من التصميم الأولي حتى التنفيذ المتكامل، بمنهجية واضحة تجعل كل
-              مشروع تجربة مريحة وواضحة.
+              نعمل اليوم انطلاقاً من مقرنا في {site.address} على تغطية احتياجات
+              أصحاب الفلل والمنازل في مختلف أحياء الرياض، من التصميم الأولي حتى
+              التنفيذ المتكامل، بمنهجية واضحة تجعل كل مشروع تجربة مريحة وواضحة.
             </p>
           </div>
           <div className="relative">
@@ -93,9 +95,9 @@ export default function AboutPage() {
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-transparent" />
             </div>
             <div className="absolute -bottom-6 -right-4 hidden rounded-3xl border border-forest/10 bg-white p-6 shadow-lift sm:block">
-              <p className="text-xl font-bold text-brand">الرياض</p>
+              <p className="text-xl font-bold text-brand">الرياض {site.postalCode}</p>
               <p className="font-latin mt-0.5 text-xs uppercase tracking-widest text-muted">
-                Riyadh · Saudi Arabia
+                Exit 22 · Southern Ring Rd
               </p>
             </div>
           </div>

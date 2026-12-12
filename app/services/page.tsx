@@ -5,7 +5,7 @@ import CtaSection from "@/components/cta-section";
 import PageHero from "@/components/page-hero";
 import FaqAccordion from "@/components/faq-accordion";
 import { JsonLd } from "@/components/json-ld";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonld";
+import { breadcrumbJsonLd, localBusinessJsonLd, serviceJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -18,6 +18,7 @@ export const metadata = buildMetadata({
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={localBusinessJsonLd()} />
       <JsonLd data={breadcrumbJsonLd([{ name: "الخدمات", url: "/services" }])} />
       <JsonLd
         data={services.map((s) => serviceJsonLd(s))}

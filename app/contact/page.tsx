@@ -4,14 +4,15 @@ import MapSection from "@/components/map-section";
 import PageHero from "@/components/page-hero";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
-import { site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
+import { mapDirectionsUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "تواصل معنا وحجز معاينة مجانية بالرياض | شركة بيت الأخضر",
   description:
-    "تواصل مع شركة بيت الأخضر في المساني، الرياض — هاتف 0557401773، واتساب، أو البريد riyadhgreenhouse@gmail.com لحجز معاينة مجانية وعرض سعر لمساحتك.",
-  keywords: "رقم شركة بيت الأخضر الرياض، عنوان بيت الأخضر المساني، حجز معاينة حدائق الرياض",
+    "تواصل مع شركة بيت الأخضر في الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية — هاتف 0557401773، واتساب، أو البريد riyadhgreenhouse@gmail.com لحجز معاينة مجانية.",
+  keywords:
+    "رقم شركة بيت الأخضر الرياض، عنوان بيت الأخضر الطريق الدائري الجنوبي مخرج 22، تنسيق حدائق الرياض 12675، حجز معاينة حدائق الرياض",
   path: "/contact",
 });
 
@@ -46,7 +47,7 @@ export default function ContactPage() {
       icon: MapPin,
       title: "الموقع",
       value: site.address,
-      href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`,
+      href: mapDirectionsUrl(),
       label: "عرض على الخريطة",
       external: true,
       ltr: false,

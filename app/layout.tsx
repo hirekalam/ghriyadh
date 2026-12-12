@@ -66,6 +66,19 @@ export const metadata: Metadata = {
     description:
       "حلول مدروسة للمساحات الخارجية في الرياض. تصميم وتنسيق يجمع بين الجمال والوظيفة ويناسب المناخ السعودي.",
   },
+  other: {
+    "geo.region": site.regionCode,
+    "geo.placename": site.city,
+    "geo.position": `${site.geo.latitude};${site.geo.longitude}`,
+    ICBM: `${site.geo.latitude}, ${site.geo.longitude}`,
+    "business:contact_data:street_address": site.streetAddress,
+    "business:contact_data:locality": site.city,
+    "business:contact_data:region": site.region,
+    "business:contact_data:postal_code": site.postalCode,
+    "business:contact_data:country_name": site.country,
+    "business:contact_data:phone_number": site.phoneTel,
+    "business:contact_data:email": site.email,
+  },
 };
 
 declare global {
