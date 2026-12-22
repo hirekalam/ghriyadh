@@ -6,7 +6,8 @@ export type EventName =
   | "email_click"
   | "contact_form_submit"
   | "service_cta_click"
-  | "map_interaction";
+  | "map_interaction"
+  | "review_click";
 
 declare global {
   interface Window {

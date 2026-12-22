@@ -46,7 +46,7 @@ export function localBusinessJsonLd() {
     ],
     address: postalAddressSchema(),
     geo: geoCoordinatesSchema(),
-    hasMap: mapDirectionsUrl(),
+    hasMap: [site.googleBusinessUrl, mapDirectionsUrl()],
     serviceArea: {
       "@type": "GeoCircle",
       geoMidpoint: geoCoordinatesSchema(),
@@ -99,15 +99,26 @@ export function localBusinessJsonLd() {
         availableLanguage: ["ar", "en"],
       },
     ],
-    potentialAction: {
-      "@type": "ReserveAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${site.url}/contact`,
-        inLanguage: "ar-SA",
+    potentialAction: [
+      {
+        "@type": "ReserveAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: `${site.url}/contact`,
+          inLanguage: "ar-SA",
+        },
+        name: "حجز معاينة مجانية لتنسيق الحدائق في الرياض",
       },
-      name: "حجز معاينة مجانية لتنسيق الحدائق في الرياض",
-    },
+      {
+        "@type": "ReviewAction",
+        name: "اكتب تقييماً لشركة بيت الأخضر على جوجل",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: site.googleBusinessUrl,
+          inLanguage: "ar-SA",
+        },
+      },
+    ],
     parentOrganization: { "@id": `${site.url}/#organization` },
     knowsAbout: [
       "تنسيق الحدائق",
@@ -117,7 +128,7 @@ export function localBusinessJsonLd() {
       "شبكات الري",
       "الجلسات الخارجية والبرجولات",
     ],
-    sameAs: [],
+    sameAs: [site.googleBusinessUrl],
   };
 }
 
@@ -160,9 +171,9 @@ export function websiteJsonLd() {
           name: brandName,
           address: postalAddressSchema(),
           geo: geoCoordinatesSchema(),
-          hasMap: mapDirectionsUrl(),
+          hasMap: [site.googleBusinessUrl, mapDirectionsUrl()],
         },
-        sameAs: [],
+        sameAs: [site.googleBusinessUrl],
       },
     ],
   };

@@ -1,7 +1,7 @@
 "use client";
 
-import { ExternalLink, Mail, MapPin, Navigation, Phone } from "lucide-react";
-import { mapEmbedUrl, mapDirectionsUrl, mapRouteUrl, site } from "@/lib/site";
+import { ExternalLink, Mail, MapPin, Navigation, Phone, Star } from "lucide-react";
+import { mapEmbedUrl, mapRouteUrl, reviewUrl, site } from "@/lib/site";
 import { trackEvent } from "./analytics";
 
 export default function MapSection() {
@@ -51,7 +51,7 @@ export default function MapSection() {
               </address>
               <div className="mt-6 flex flex-wrap items-center gap-5">
                 <a
-                  href={mapDirectionsUrl()}
+                  href={site.googleBusinessUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("map_interaction", { label: "open-maps" })}
@@ -69,6 +69,16 @@ export default function MapSection() {
                 >
                   <Navigation className="h-4 w-4 text-brand" />
                   الحصول على الاتجاهات
+                </a>
+                <a
+                  href={reviewUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackEvent("review_click", { label: "map-section" })}
+                  className="inline-flex items-center gap-2 font-semibold text-gold-deep hover:text-brand hover:underline"
+                >
+                  <Star className="h-4 w-4 fill-current" />
+                  اكتب تقييماً على جوجل
                 </a>
               </div>
             </div>

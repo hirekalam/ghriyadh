@@ -1,10 +1,10 @@
-import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone, Star } from "lucide-react";
 import ContactForm from "@/components/contact-form";
 import MapSection from "@/components/map-section";
 import PageHero from "@/components/page-hero";
 import { JsonLd } from "@/components/json-ld";
 import { breadcrumbJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
-import { mapDirectionsUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
+import { mapDirectionsUrl, reviewUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -206,6 +206,32 @@ export default function ContactPage() {
                 ))}
               </ul>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-pad">
+        <div className="container-site">
+          <div className="card-surface mx-auto flex max-w-3xl flex-col items-center gap-5 p-8 text-center sm:p-10">
+            <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-tint text-gold-deep">
+              <Star className="h-7 w-7 fill-current" strokeWidth={1.6} />
+            </span>
+            <h2 className="text-2xl font-bold text-ink sm:text-3xl">
+              هل أعجبك عملنا؟
+            </h2>
+            <p className="max-w-xl leading-relaxed text-muted">
+              تقييمك على خرائط جوجل يساعدنا على تطوير خدمتنا ويمنح عملاء آخرين في
+              الرياض ثقة عند اختيارهم. شاركنا تجربتك في دقيقة واحدة.
+            </p>
+            <a
+              href={reviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+            >
+              <Star className="h-5 w-5 fill-current" />
+              اكتب تقييماً على جوجل
+            </a>
           </div>
         </div>
       </section>

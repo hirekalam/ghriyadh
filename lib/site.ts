@@ -25,6 +25,9 @@ export const site = {
   whatsapp: "966579828370",
   email: "riyadhgreenhouse@gmail.com",
   url: "https://www.greenhouseriyadh.com",
+  // Google Business Profile (GMB) — verified maps listing of the company.
+  // Also doubles as the "write a review" request link.
+  googleBusinessUrl: "https://maps.app.goo.gl/aWfyPgM8khBEnSKT7",
   // Google Maps query pointing to the exact verified address
   mapQuery: "الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية",
   mapEmbedQuery:
@@ -61,3 +64,6 @@ export function mapDirectionsUrl() {
 export function mapRouteUrl() {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(site.mapQuery)}`;
 }
+
+// Google review request link — opens the GMB listing so a customer can write a review.
+export const reviewUrl = site.googleBusinessUrl;

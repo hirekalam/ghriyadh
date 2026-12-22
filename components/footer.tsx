@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
+import { ExternalLink, Mail, MapPin, Phone, Star } from "lucide-react";
 import { footerAreas } from "@/lib/neighborhoods";
-import { mapDirectionsUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
+import { mapDirectionsUrl, reviewUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
 import { services } from "@/lib/services";
 import LeafPattern from "./leaf-pattern";
 import GardenPattern from "./garden-pattern";
@@ -68,6 +68,14 @@ export default function Footer() {
                 <span>{site.address}</span>
               </a>
             </address>
+            <a
+              href={reviewUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 text-white/80 transition-colors hover:text-lime-leaf"
+            >
+              <Star className="h-4 w-4" /> قيّمنا على خرائط جوجل
+            </a>
           </div>
         </div>
 
