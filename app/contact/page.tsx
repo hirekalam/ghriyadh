@@ -10,7 +10,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "تواصل معنا وحجز معاينة مجانية بالرياض | شركة بيت الأخضر",
   description:
-    "تواصل مع شركة بيت الأخضر في الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية — هاتف 0557401773، واتساب، أو البريد riyadhgreenhouse@gmail.com لحجز معاينة مجانية.",
+    "تواصل مع شركة بيت الأخضر في الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية — هاتف 0579828370، واتساب، أو البريد riyadhgreenhouse@gmail.com لحجز معاينة مجانية.",
   keywords:
     "رقم شركة بيت الأخضر الرياض، عنوان بيت الأخضر الطريق الدائري الجنوبي مخرج 22، تنسيق حدائق الرياض 12675، حجز معاينة حدائق الرياض",
   path: "/contact",
@@ -29,7 +29,7 @@ export default function ContactPage() {
     {
       icon: MessageCircle,
       title: "واتساب",
-      value: "+966557401773",
+      value: "+966579828370",
       href: whatsappLink(defaultWhatsappMsg),
       label: "راسلنا الآن",
       external: true,

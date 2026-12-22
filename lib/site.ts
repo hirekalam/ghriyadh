@@ -20,9 +20,9 @@ export const site = {
     latitude: 24.58582,
     longitude: 46.71821,
   },
-  phoneDisplay: "0557401773",
-  phoneTel: "+966557401773",
-  whatsapp: "966557401773",
+  phoneDisplay: "0579828370",
+  phoneTel: "+966579828370",
+  whatsapp: "966579828370",
   email: "riyadhgreenhouse@gmail.com",
   url: "https://www.greenhouseriyadh.com",
   // Google Maps query pointing to the exact verified address
