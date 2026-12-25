@@ -30,8 +30,9 @@ export const site = {
   googleBusinessUrl: "https://maps.app.goo.gl/aWfyPgM8khBEnSKT7",
   // Google Maps query pointing to the exact verified address
   mapQuery: "الطريق الدائري الجنوبي، مخرج ٢٢، الرياض 12675، المملكة العربية السعودية",
-  mapEmbedQuery:
-    "%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82+%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A+%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%8C+%D9%85%D8%AE%D8%B1%D8%AC+%D9%A2%D9%A2%D8%8C+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6+12675%D8%8C+%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9+%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+  // Official Google Maps embed URL (from the GMB listing)
+  mapEmbedSrc:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d232176.0357485322!2d46.717601569434294!3d24.597803365270586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x825198be79af8531%3A0x56bfae07c3b81b14!2z2KfZhNio2YrYqiDYp9mE2KPYrti22LEgLSDYqtmN2LPZitmCINit2K_Yp9im2YI!5e0!3m2!1sen!2ssa!4v1798197069741!5m2!1sen!2ssa",
 };
 
 export const navLinks = [
@@ -54,7 +55,7 @@ export const defaultWhatsappMsg =
   "السلام عليكم، أرغب في الاستفسار عن خدمات تنسيق الحدائق في الرياض.";
 
 export function mapEmbedUrl() {
-  return `https://www.google.com/maps?q=${site.mapEmbedQuery}&hl=ar&z=15&output=embed`;
+  return site.mapEmbedSrc;
 }
 
 export function mapDirectionsUrl() {
