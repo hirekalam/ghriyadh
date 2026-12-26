@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ExternalLink, Mail, MapPin, Phone, Star } from "lucide-react";
+import { Mail, MapPin, Phone, Star } from "lucide-react";
 import { footerAreas } from "@/lib/neighborhoods";
 import { mapDirectionsUrl, reviewUrl, site, whatsappLink, defaultWhatsappMsg } from "@/lib/site";
 import { services } from "@/lib/services";
@@ -150,16 +150,6 @@ export default function Footer() {
           <p>
             © {year} البيت الأخضر — Green House · الرياض {site.postalCode}، {site.country}
           </p>
-          <a
-            href="https://hirekalam.vercel.app/web-design-saudi-arabia"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 rounded-2xl border border-gold-light/30 bg-gold-light/10 px-3.5 py-2 text-xs font-semibold text-gold-soft transition-all duration-300 hover:border-gold-light/60 hover:bg-gold-light/15 hover:shadow-gold"
-          >
-            <span className="h-1.5 w-1.5 rotate-45 rounded-[1px] bg-gold-gradient transition-transform duration-300 group-hover:rotate-[135deg]" />
-            شركة تصميم مواقع الكترونية في السعودية
-            <ExternalLink className="h-3.5 w-3.5 opacity-70 transition-opacity group-hover:opacity-100" />
-          </a>
           <div className="flex items-center gap-5">
             <Link href="/privacy" className="hover:text-lime-leaf">سياسة الخصوصية</Link>
             <Link href="/terms" className="hover:text-lime-leaf">الشروط والأحكام</Link>
